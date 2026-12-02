@@ -5,32 +5,14 @@
 #  Chili GNU/Linux - https://chililinux.com
 #
 #  Created: 2019/04/05
-#  Updated: qua 02 dez 2026 15:48:01 -04
+#  Updated: qua 02 dez 2026 16:06:29 -04
 #
 #  Copyright (c) 2019-2026, Vilmar Catafesta <vcatafesta@gmail.com>
 #  Copyright (c) 2019-2026, ChiliLinux Development Team <https://chililinux.com> <https://github.com/chililinux>
 #  Assembled By Vilmar Catafesta for the ChiliLinux project.
-#  All rights reserved.
 #
-#  Redistribution and use in source and binary forms, with or without
-#  modification, are permitted provided that the following conditions
-#  are met:
-#  1. Redistributions of source code must retain the above copyright
-#     notice, this list of conditions and the following disclaimer.
-#  2. Redistributions in binary form must reproduce the above copyright
-#     notice, this list of conditions and the following disclaimer in the
-#     documentation and/or other materials provided with the distribution.
-#
-#  THIS SOFTWARE IS PROVIDED BY THE AUTHOR AS IS'' AND ANY EXPRESS OR
-#  IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES
-#  OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE DISCLAIMED.
-#  IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY DIRECT, INDIRECT,
-#  INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT
-#  NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,
-#  DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
-#  THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
-#  (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF
-#  THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+#  SPDX-License-Identifier: MIT
+#  Distribuído sob a licença MIT; veja o arquivo LICENSE.
 #########################################################################
 export LANGUAGE="${LANGUAGE:-pt_BR}"
 export TEXTDOMAINDIR=/usr/share/locale
@@ -51,7 +33,7 @@ has_command gettext || gettext() { printf '%s' "$1"; }
 
 #declare -r APP="${0##*/}"
 declare -r _APP_="chili-clonedisk"
-declare -r _VERSION_="6.9.25.20261202"
+declare -r _VERSION_="6.9.26.20261202"
 declare dialogRcFile="$HOME/.dialogrc"
 # Log de operações: $LOGDIR/chili-clonedisk-AAAAMMDD-HHMM.log (pode ser trocado via ambiente)
 declare LOGDIR="${LOGDIR:-/tmp}"
@@ -2493,7 +2475,7 @@ $cLB7 ${ccolor}↵ ENTER${RESET} $cLB8"
 	cmsg_Prosseguir="$(gettext "Prosseguir?")"
 	cmsg_Informacoes_do_qemu_img_indisponiveis="$(gettext "Informações do qemu-img indisponíveis")"
 	cmsg_Este_programa_pode_ser_redistribuido_livremente="$(gettext "Este programa pode ser redistribuído livremente")"
-	cmsg_sob_os_termos_da_Licenca_Publica="$(gettext "sob os termos da Licença Pública Geral GNU")"
+	cmsg_sob_os_termos_da_Licenca_Publica="$(gettext "sob os termos da Licença MIT")"
 	cmsg_Este_script_precisa_ser_executado_como="$(gettext "Este script precisa ser executado como root. Elevando privilégios...")"
 	cmsg_Erro_nao_foi_possivel_elevar_os="$(gettext "Erro: não foi possível elevar os privilégios. Execute manualmente como root.")"
 	cmsg_Instalando_pacotes_necessarios="$(gettext "Instalando pacotes necessários")"
@@ -4793,6 +4775,14 @@ sh_choose_clone_type
 #########################################################################
 # ChangeLog
 #########################################################################
+#
+# 2026-12-02 (v6.9.26.20261202)
+#
+# Licença
+#  - Cabeçalho com o texto estilo BSD trocado por SPDX-License-Identifier: MIT,
+#    igual ao arquivo LICENSE e ao PKGBUILD.
+#  - -V dizia "sob os termos da Licença Pública Geral GNU"; agora "sob os
+#    termos da Licença MIT" (msgid novo, traduções a gerar nos .po).
 #
 # 2026-12-02 (v6.9.25.20261202)
 #
