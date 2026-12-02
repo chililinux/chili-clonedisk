@@ -5,7 +5,7 @@
 #  Chili GNU/Linux - https://chililinux.com
 #
 #  Created: 2019/04/05
-#  Updated: dom 27 set 2026 15:21:14 -04
+#  Updated: qua 02 dez 2026 15:48:01 -04
 #
 #  Copyright (c) 2019-2026, Vilmar Catafesta <vcatafesta@gmail.com>
 #  Copyright (c) 2019-2026, ChiliLinux Development Team <https://chililinux.com> <https://github.com/chililinux>
@@ -51,7 +51,7 @@ has_command gettext || gettext() { printf '%s' "$1"; }
 
 #declare -r APP="${0##*/}"
 declare -r _APP_="chili-clonedisk"
-declare -r _VERSION_="6.9.24.20260924"
+declare -r _VERSION_="6.9.25.20261202"
 declare dialogRcFile="$HOME/.dialogrc"
 # Log de operações: $LOGDIR/chili-clonedisk-AAAAMMDD-HHMM.log (pode ser trocado via ambiente)
 declare LOGDIR="${LOGDIR:-/tmp}"
@@ -309,7 +309,7 @@ display_result() {
 		--beep \
 		--no-cr-wrap \
 		--no-collapse \
-		--msgbox "$*" \
+		--msgbox "$(printf '%s' "$@")" \
 		25 100 >/dev/tty
 }
 
@@ -511,7 +511,7 @@ sh_pad() {
 }
 
 sh_time_elapsed() {
-	local end_time=$(date +%s)                # Obtém o tempo de término em segundos desde a época Unix
+	local end_time=${end_time:-$(date +%s)}   # término registrado em sh_end_time_elapsed (ou agora)
 	local duration=$((end_time - start_time)) # Calcula a duração em segundos
 	local hours=$((duration / 3600))
 	local minutes=$(((duration % 3600) / 60))
@@ -527,10 +527,12 @@ sh_time_elapsed() {
 sh_start_time_elapsed() {
 	start_datetime=$(date)
 	start_time=$(date +%s)
+	end_time=
 }
 
 sh_end_time_elapsed() {
 	end_datetime=$(date)
+	end_time=$(date +%s)
 }
 
 # Bloco padrão de início/término/tempo decorrido para os resumos (display_result)
@@ -3092,6 +3094,7 @@ sh_get_network_format() {
 		--clear \
 		--stdout \
 		--backtitle "$ccabec" \
+		--colors \
 		--title "${cmsg_FORMATO_DE_COMPRESSAO}" \
 		--ok-label "${cmsg_Select}" \
 		--cancel-label "${cmsg_button_voltar}" \
@@ -4790,6 +4793,18 @@ sh_choose_clone_type
 #########################################################################
 # ChangeLog
 #########################################################################
+#
+# 2026-12-02 (v6.9.25.20261202)
+#
+# Correções
+#  - display_result juntava as partes da mensagem com espaço ("$*"): as
+#    linhas depois de cada parte começavam deslocadas uma coluna (ex.:
+#    "Data/hora de início" desalinhada de "Data/hora de término").
+#  - Tempo decorrido era calculado na hora de mostrar o resumo e incluía a
+#    verificação sha256 feita depois do término; agora usa o mesmo instante
+#    da "Data/hora de término".
+#  - Menu de formato da imagem remota sem --colors: o cabeçalho aparecia com
+#    os códigos \Zb\Z7\Zr crus.
 #
 # 2026-09-27 (v6.9.24.20260924)
 #
