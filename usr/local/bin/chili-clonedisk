@@ -5,7 +5,7 @@
 #  Chili GNU/Linux - https://chililinux.com
 #
 #  Created: 2019/04/05
-#  Updated: qua 02 dez 2026 16:06:29 -04
+#  Updated: qua 02 dez 2026 21:09:24 -04
 #
 #  Copyright (c) 2019-2026, Vilmar Catafesta <vcatafesta@gmail.com>
 #  Copyright (c) 2019-2026, ChiliLinux Development Team <https://chililinux.com> <https://github.com/chililinux>
@@ -33,7 +33,7 @@ has_command gettext || gettext() { printf '%s' "$1"; }
 
 #declare -r APP="${0##*/}"
 declare -r _APP_="chili-clonedisk"
-declare -r _VERSION_="6.9.26.20261202"
+declare -r _VERSION_="6.9.27.20261202"
 declare dialogRcFile="$HOME/.dialogrc"
 # Log de operações: $LOGDIR/chili-clonedisk-AAAAMMDD-HHMM.log (pode ser trocado via ambiente)
 declare LOGDIR="${LOGDIR:-/tmp}"
@@ -263,7 +263,7 @@ msg() {
 mensagem() {
 	${DIALOG} \
 		--title "$ctitle" \
-		--backtitle "$ccabec" \
+		--colors --backtitle "$ccabec" \
 		--infobox "$*" \
 		6 60
 }
@@ -2800,7 +2800,7 @@ run_dialog_stream() {
 	fi
 	stdbuf -oL -eL "$@" 2>&1 |
 		${DIALOG} \
-			--backtitle "$ccabec" \
+			--colors --backtitle "$ccabec" \
 			--progressbox "$title" 20 70
 	local status=${PIPESTATUS[0]}
 	return "$status"
@@ -2882,7 +2882,7 @@ export -f sh_checkDependencies
 
 sh_display() {
 	if [[ "$(tput cols)" -lt 80 ]] || [[ "$(tput lines)" -lt 24 ]]; then
-		dialog --backtitle "$ccabec" \
+		dialog --colors --backtitle "$ccabec" \
 			--title "${cmsg_TERMINAL_MUITO_PEQUENO}" \
 			--msgbox "\n\
 ${cmsg_Antes_de_continuar_redimensione_seu_terminal}\n\
@@ -3048,7 +3048,7 @@ sh_ssh_login() {
 		return 1
 	fi
 
-	SSH_PASSWORD=$(${DIALOG} --backtitle "$ccabec" --title "${cmsg_AUTENTICACAO_REQUERIDA}" --clear --insecure --passwordbox "${cmsg_A_conexao_direta_por_chave_falhou} $user@$ip:" 10 60 2>&1 >/dev/tty)
+	SSH_PASSWORD=$(${DIALOG} --colors --backtitle "$ccabec" --title "${cmsg_AUTENTICACAO_REQUERIDA}" --clear --insecure --passwordbox "${cmsg_A_conexao_direta_por_chave_falhou} $user@$ip:" 10 60 2>&1 >/dev/tty)
 	if [[ $? -ne 0 || -z "$SSH_PASSWORD" ]]; then
 		return 1
 	fi
@@ -3653,7 +3653,7 @@ sh_hosts_pick() {
 
 		choice=$(${DIALOG} \
 			--stdout \
-			--backtitle "$ccabec" \
+			--colors --backtitle "$ccabec" \
 			--title "${cmsg_remotos_salvos^^}" \
 			--ok-label "${cmsg_Select}" \
 			--cancel-label "${cmsg_button_voltar}" \
@@ -4170,7 +4170,7 @@ sh_remote_disk_to_image() {
 	while true; do
 		outfile=$(${DIALOG} \
 			--stdout \
-			--backtitle "$ccabec" \
+			--colors --backtitle "$ccabec" \
 			--title "** ${cmsg_NOME_DA_IMAGEM} **" \
 			--ok-label "${cmsg_Select}" \
 			--cancel-label "${cmsg_button_voltar}" \
@@ -4489,7 +4489,7 @@ sh_restore_network_ssh() {
 	# 2. destino: disco inteiro ou partição
 	kind=$(${DIALOG} \
 		--stdout \
-		--backtitle "$ccabec" \
+		--colors --backtitle "$ccabec" \
 		--title "${cmsg_Restaurar_em^^}" \
 		--ok-label "${cmsg_Select}" \
 		--cancel-label "${cmsg_button_voltar}" \
@@ -4601,7 +4601,7 @@ sh_choose_language() {
 
 	lang=$(${DIALOG} \
 		--stdout \
-		--backtitle "$ccabec" \
+		--colors --backtitle "$ccabec" \
 		--title "${cmsg_Idioma^^}" \
 		--ok-label "${cmsg_Select}" \
 		--cancel-label "${cmsg_button_voltar}" \
@@ -4775,6 +4775,14 @@ sh_choose_clone_type
 #########################################################################
 # ChangeLog
 #########################################################################
+#
+# 2026-12-02 (v6.9.27.20261202)
+#
+# Correções
+#  - Cabeçalho (backtitle) aparecia com os códigos \Zb\Z7\Zr crus em 8 telas
+#    abertas sem --colors: aviso de terminal pequeno (sh_display), mensagem,
+#    run_dialog_stream, senha SSH (sh_ssh_login), sh_hosts_pick,
+#    sh_remote_disk_to_image, sh_restore_network_ssh e sh_choose_language.
 #
 # 2026-12-02 (v6.9.26.20261202)
 #
