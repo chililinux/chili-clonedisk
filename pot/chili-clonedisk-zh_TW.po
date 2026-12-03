@@ -1,1063 +1,1031 @@
-# Chili Tradutor Go - 2.1.24-20260816
+# Chili Tradutor Go - 2.1.30-20260928
 # Copyright (C) 2019-2026 Vilmar Catafesta <vcatafesta@gmail.com>
-# This file is distributed under the same license as the chili-tradutor-go package.
+# This file is distributed under the same license as the chili-clonedisk package.
 msgid ""
 msgstr ""
-"Project-Id-Version: chili-tradutor-go 2.1.24-20260816\n"
-"POT-Creation-Date: 2026-09-27 15:26-0400\n"
-"PO-Revision-Date: 2026-09-27 15:26-0400\n"
+"Project-Id-Version: chili-clonedisk\n"
+"POT-Creation-Date: 2026-12-03 02:29-0400\n"
+"PO-Revision-Date: 2026-12-03 02:29-0400\n"
 "Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
-"Language-Team: Portuguese <https://github.com/chililinux/chili-tradutor-go>\n"
+"Language-Team: zh_TW <https://github.com/chililinux/chili-tradutor-go>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Language: zh_TW\n"
-"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
 
-#: usr/local/bin/chili-clonedisk:60
+#: usr/local/bin/chili-clonedisk:42
 msgid "findmnt"
-msgstr "發現"
+msgstr "findmnt"
 
-#: usr/local/bin/chili-clonedisk:2408
+#: usr/local/bin/chili-clonedisk:2392
 msgid "Clonar Disco para Imagem"
-msgstr "將磁碟複製到映像"
+msgstr "將磁碟複製為映像檔"
 
-#: usr/local/bin/chili-clonedisk:2409
+#: usr/local/bin/chili-clonedisk:2393
 msgid "Clonar Partição para Imagem"
-msgstr "Clonar Partição para Imagem"
+msgstr "將分割區複製到映像檔"
 
-#: usr/local/bin/chili-clonedisk:2410
+#: usr/local/bin/chili-clonedisk:2394
 msgid "Listar Discos"
 msgstr "列出光碟"
 
-#: usr/local/bin/chili-clonedisk:2413
+#: usr/local/bin/chili-clonedisk:2397
 msgid "Escolha o tipo de clone"
 msgstr "選擇克隆類型"
 
-#: usr/local/bin/chili-clonedisk:2414
+#: usr/local/bin/chili-clonedisk:2398
 msgid "** AVISO **"
 msgstr "** 注意 **"
 
-#: usr/local/bin/chili-clonedisk:2415
+#: usr/local/bin/chili-clonedisk:2399
 msgid "Necessário desmontar as partições abaixo antes de prosseguir"
-msgstr "在繼續之前，您必須卸載以下分割區"
+msgstr "在繼續之前需要拆除以下分區"
 
-#: usr/local/bin/chili-clonedisk:2416
+#: usr/local/bin/chili-clonedisk:2400
 msgid "Desmontar ?"
-msgstr "拆卸？"
+msgstr "拆解？"
 
-#: usr/local/bin/chili-clonedisk:2417
+#: usr/local/bin/chili-clonedisk:2401
 msgid "ERRO"
 msgstr "錯誤"
 
-#: usr/local/bin/chili-clonedisk:2418
+#: usr/local/bin/chili-clonedisk:2402
 msgid "Info disco"
-msgstr "資訊迪斯可"
+msgstr "專輯資訊"
 
-#: usr/local/bin/chili-clonedisk:2419
+#: usr/local/bin/chili-clonedisk:2403
 msgid "DISCO DE DESTINO"
 msgstr "目標磁碟"
 
-#: usr/local/bin/chili-clonedisk:2420
+#: usr/local/bin/chili-clonedisk:2404
 msgid "Escolha o disco ORIGEM"
 msgstr "選擇來源磁碟"
 
-#: usr/local/bin/chili-clonedisk:2421
+#: usr/local/bin/chili-clonedisk:2405
 msgid "Escolha o disco DESTINO"
 msgstr "選擇目標磁碟"
 
-#: usr/local/bin/chili-clonedisk:2422
+#: usr/local/bin/chili-clonedisk:2406
 msgid "Escolha a partição ORIGEM"
-msgstr "選擇ORIGIN分區"
+msgstr "選擇來源分區"
 
-#: usr/local/bin/chili-clonedisk:2423
+#: usr/local/bin/chili-clonedisk:2407
 msgid "Escolha a partição DESTINO"
 msgstr "選擇目標分割區"
 
-#: usr/local/bin/chili-clonedisk:2424
+#: usr/local/bin/chili-clonedisk:2408
 msgid "Sim"
-msgstr "辛"
+msgstr "是的"
 
-#: usr/local/bin/chili-clonedisk:2425
+#: usr/local/bin/chili-clonedisk:2409
 msgid "Não"
 msgstr "不"
 
-#: usr/local/bin/chili-clonedisk:2426
+#: usr/local/bin/chili-clonedisk:2410
 msgid "Seletor de temas da interface (dialog)"
 msgstr "介面主題選擇器（對話框）"
 
-#: usr/local/bin/chili-clonedisk:2428
+#: usr/local/bin/chili-clonedisk:2412
 msgid "Use as teclas"
-msgstr "用作 Teclas"
+msgstr "使用按鍵"
 
-#: usr/local/bin/chili-clonedisk:2429
+#: usr/local/bin/chili-clonedisk:2413
 msgid "PARA CIMA"
-msgstr "登頂"
+msgstr "向上"
 
-#: usr/local/bin/chili-clonedisk:2430
+#: usr/local/bin/chili-clonedisk:2414
 msgid "e"
 msgstr "e"
 
-#: usr/local/bin/chili-clonedisk:2431
+#: usr/local/bin/chili-clonedisk:2415
 msgid "PARA BAIXO"
 msgstr "向下"
 
-#: usr/local/bin/chili-clonedisk:2432
+#: usr/local/bin/chili-clonedisk:2416
 msgid "para navegar"
-msgstr "導航"
+msgstr "導航用"
 
-#: usr/local/bin/chili-clonedisk:2433
+#: usr/local/bin/chili-clonedisk:2417
 msgid "Use"
 msgstr "使用"
 
-#: usr/local/bin/chili-clonedisk:2434
+#: usr/local/bin/chili-clonedisk:2418
 msgid "para alternar entre os botões"
 msgstr "在按鈕之間切換"
 
-#: usr/local/bin/chili-clonedisk:2435
+#: usr/local/bin/chili-clonedisk:2419
 msgid "para selecionar|aceitar"
 msgstr "選擇|接受"
 
-#: usr/local/bin/chili-clonedisk:2442
+#: usr/local/bin/chili-clonedisk:2426
 msgid "ORIGEM e DESTINO não podem ser o mesmo dispositivo"
-msgstr "ORIGIN 和 DESTINATION 不能是同一設備"
+msgstr "來源和目的地不能是同一設備"
 
-#: usr/local/bin/chili-clonedisk:2443
+#: usr/local/bin/chili-clonedisk:2427
 msgid "Executando clonagem de disco"
-msgstr "執行磁碟克隆"
+msgstr "正在執行磁碟克隆"
 
-#: usr/local/bin/chili-clonedisk:2444
+#: usr/local/bin/chili-clonedisk:2428
 msgid "Selecionar"
 msgstr "選擇"
 
-#: usr/local/bin/chili-clonedisk:2445
+#: usr/local/bin/chili-clonedisk:2429
 msgid "Sair"
-msgstr "出去"
+msgstr "退出"
 
-#: usr/local/bin/chili-clonedisk:2446
+#: usr/local/bin/chili-clonedisk:2430
 msgid "Voltar"
-msgstr "要回去"
+msgstr "返回"
 
-#: usr/local/bin/chili-clonedisk:2447
+#: usr/local/bin/chili-clonedisk:2431
 msgid "DISCO DE ORIGEM"
-msgstr "來源磁碟"
+msgstr "原始磁碟"
 
-#: usr/local/bin/chili-clonedisk:2448
+#: usr/local/bin/chili-clonedisk:2432
 msgid "PARTIÇÃO DE ORIGEM"
-msgstr "來源分區"
+msgstr "原產地劃分"
 
-#: usr/local/bin/chili-clonedisk:2449
+#: usr/local/bin/chili-clonedisk:2433
 msgid "PARTIÇÃO DE DESTINO"
-msgstr "目標分區"
+msgstr "目的地分區"
 
-#: usr/local/bin/chili-clonedisk:2450
+#: usr/local/bin/chili-clonedisk:2434
 msgid "AVISO!"
-msgstr "注意！"
+msgstr "警告！"
 
-#: usr/local/bin/chili-clonedisk:2450
+#: usr/local/bin/chili-clonedisk:2434
 msgid "Todos os dados disco/partição de DESTINO abaixo serão perdidos!"
-msgstr "以下所有 DESTINATION 磁碟/分割資料都會遺失！"
+msgstr "下面所有目標磁碟/分割區的資料都將遺失！"
 
-#: usr/local/bin/chili-clonedisk:2451
+#: usr/local/bin/chili-clonedisk:2435
 msgid "Continuar com a clonagem"
-msgstr "繼續克隆"
+msgstr "繼續進行複製"
 
-#: usr/local/bin/chili-clonedisk:2452
+#: usr/local/bin/chili-clonedisk:2436
 msgid "IMAGEM ORIGEM"
-msgstr "來源影像"
+msgstr "原始圖像"
 
-#: usr/local/bin/chili-clonedisk:2453
+#: usr/local/bin/chili-clonedisk:2437
 msgid "IMAGEM DESTINO"
 msgstr "目的地圖片"
 
-#: usr/local/bin/chili-clonedisk:2454
+#: usr/local/bin/chili-clonedisk:2438
 msgid "Clonagem concluída!"
-msgstr "克隆完成！"
+msgstr "複製完成！"
 
-#: usr/local/bin/chili-clonedisk:2455
+#: usr/local/bin/chili-clonedisk:2439
 msgid "para"
-msgstr "到"
+msgstr "給"
 
-#: usr/local/bin/chili-clonedisk:2458
+#: usr/local/bin/chili-clonedisk:2442
 msgid "S"
 msgstr "S"
 
-#: usr/local/bin/chili-clonedisk:2459
+#: usr/local/bin/chili-clonedisk:2443
 msgid "n"
 msgstr "n"
 
-#: usr/local/bin/chili-clonedisk:2460
+#: usr/local/bin/chili-clonedisk:2444
 msgid "Data/hora de início"
 msgstr "開始日期/時間"
 
-#: usr/local/bin/chili-clonedisk:2461
+#: usr/local/bin/chili-clonedisk:2445
 msgid "Data/hora de término"
 msgstr "結束日期/時間"
 
-#: usr/local/bin/chili-clonedisk:2462
+#: usr/local/bin/chili-clonedisk:2446
 msgid "Tempo decorrido"
 msgstr "經過時間"
 
-#: usr/local/bin/chili-clonedisk:2463
+#: usr/local/bin/chili-clonedisk:2447
 msgid "Dispositivo"
 msgstr "裝置"
 
-#: usr/local/bin/chili-clonedisk:2464
+#: usr/local/bin/chili-clonedisk:2448
 msgid "Nome"
 msgstr "姓名"
 
-#: usr/local/bin/chili-clonedisk:2465
+#: usr/local/bin/chili-clonedisk:2449
 msgid "Transporte"
-msgstr "運輸"
+msgstr "交通"
 
-#: usr/local/bin/chili-clonedisk:2466
+#: usr/local/bin/chili-clonedisk:2450
 msgid "Rótulo"
 msgstr "標籤"
 
-#: usr/local/bin/chili-clonedisk:2467
+#: usr/local/bin/chili-clonedisk:2451
 msgid "Modelo"
 msgstr "模型"
 
-#: usr/local/bin/chili-clonedisk:2468
+#: usr/local/bin/chili-clonedisk:2452
 msgid "Tamanho"
-msgstr "尺寸"
+msgstr "大小"
 
-#: usr/local/bin/chili-clonedisk:2469
+#: usr/local/bin/chili-clonedisk:2453
 msgid "Sistema de arquivos"
 msgstr "檔案系統"
 
-#: usr/local/bin/chili-clonedisk:2470
+#: usr/local/bin/chili-clonedisk:2454
 msgid "Entre com o nome da imagem"
-msgstr "Entre com o nome da imagem"
+msgstr "輸入圖片名稱"
 
-#: usr/local/bin/chili-clonedisk:2471
+#: usr/local/bin/chili-clonedisk:2455
 msgid "NOME DA IMAGEM"
-msgstr "圖片名稱"
+msgstr "圖像名稱"
 
-#: usr/local/bin/chili-clonedisk:2472
+#: usr/local/bin/chili-clonedisk:2456
 msgid "Nome da imagem inválido! Tente novamente."
-msgstr "图片名称无效！請再試一次。"
+msgstr "圖像名稱無效！請再試一次。"
 
-#: usr/local/bin/chili-clonedisk:2473
-#, sh-printf-format
+#: usr/local/bin/chili-clonedisk:2457
 msgid "Imagem '%s' já existe. Tentar outro nome?"
-msgstr "Imagem '%s' já existe. Tentar outro nome?"
+msgstr "圖片 '%s' 已經存在。要嘗試其他名稱嗎？"
 
-#: usr/local/bin/chili-clonedisk:2474
+#: usr/local/bin/chili-clonedisk:2458
 msgid "FORMATO DA IMAGEM"
-msgstr "影像格式"
+msgstr "圖像格式"
 
-#: usr/local/bin/chili-clonedisk:2475
+#: usr/local/bin/chili-clonedisk:2459
 msgid "Escolha o formato e compressão da imagem de destino:"
-msgstr "選擇目標影像的格式和壓縮："
+msgstr "選擇目標圖像的格式和壓縮方式："
 
-#: usr/local/bin/chili-clonedisk:2476
+#: usr/local/bin/chili-clonedisk:2460
 msgid "Imagem Bruta"
-msgstr "原始影像"
+msgstr "原始圖像"
 
-#: usr/local/bin/chili-clonedisk:2477
+#: usr/local/bin/chili-clonedisk:2461
 msgid "Imagem Comprimida"
 msgstr "壓縮影像"
 
-#: usr/local/bin/chili-clonedisk:2478
-#, sh-printf-format
+#: usr/local/bin/chili-clonedisk:2462
 msgid "Erro: O utilitário '%s' não está instalado no sistema."
-msgstr "Erro: O utilitário '%s' não está instalado no sistema."
+msgstr "錯誤：系統中未安裝實用程式 '%s'。"
 
-#: usr/local/bin/chili-clonedisk:2479
+#: usr/local/bin/chili-clonedisk:2463
 msgid "Convertendo para QCOW2..."
 msgstr "正在轉換為 QCOW2..."
 
-#: usr/local/bin/chili-clonedisk:2480
+#: usr/local/bin/chili-clonedisk:2464
 msgid "Origem"
-msgstr "起源"
+msgstr "來源"
 
-#: usr/local/bin/chili-clonedisk:2481
+#: usr/local/bin/chili-clonedisk:2465
 msgid "Destino"
-msgstr "目的地"
+msgstr "命運"
 
-#: usr/local/bin/chili-clonedisk:2482
+#: usr/local/bin/chili-clonedisk:2466
 msgid "Aguarde, esta operação pode levar alguns minutos..."
-msgstr "請稍候，此操作可能需要幾分鐘..."
+msgstr "請稍候，這個操作可能需要幾分鐘..."
 
-#: usr/local/bin/chili-clonedisk:2483
+#: usr/local/bin/chili-clonedisk:2467
 msgid "Aguarde, escaneando por imagens..."
 msgstr "請稍候，正在掃描影像..."
 
-#: usr/local/bin/chili-clonedisk:2484
-#, sh-printf-format
+#: usr/local/bin/chili-clonedisk:2468
 msgid "Erro: nenhuma imagem encontrada em '%s'"
-msgstr "錯誤：在“%s”中找不到影像"
+msgstr "錯誤：在 '%s' 中未找到任何圖像"
 
-#: usr/local/bin/chili-clonedisk:2485
+#: usr/local/bin/chili-clonedisk:2469
 msgid "Info imagem"
-msgstr "Info imagem"
+msgstr "圖片資訊"
 
-#: usr/local/bin/chili-clonedisk:2486
+#: usr/local/bin/chili-clonedisk:2470
 msgid "Imagens encontradas"
-msgstr "找到圖片"
+msgstr "找到的圖片"
 
-#: usr/local/bin/chili-clonedisk:2487
+#: usr/local/bin/chili-clonedisk:2471
 msgid "SELECIONE A IMAGEM DE ORIGEM"
-msgstr "選擇來源影像"
+msgstr "選擇來源圖片"
 
-#: usr/local/bin/chili-clonedisk:2488
-#, sh-printf-format
+#: usr/local/bin/chili-clonedisk:2472
 msgid "IMAGENS em %s"
-msgstr "%s 中的圖片"
+msgstr "IMAGENS 在 %s"
 
-#: usr/local/bin/chili-clonedisk:2489
+#: usr/local/bin/chili-clonedisk:2473
 msgid "O disco de DESTINO é menor que o disco de ORIGEM"
-msgstr "DESTINATION 磁碟小於 SOURCE 磁碟"
+msgstr "目的地的磁碟比來源的磁碟小"
 
-#: usr/local/bin/chili-clonedisk:2490
+#: usr/local/bin/chili-clonedisk:2474
 msgid "A partição de DESTINO é menor que a partição de ORIGEM"
-msgstr "DESTINATION 分區小於 SOURCE 分區"
+msgstr "目標分割區小於來源分割區"
 
-#: usr/local/bin/chili-clonedisk:2491
+#: usr/local/bin/chili-clonedisk:2475
 msgid "Prosseguir?"
-msgstr "繼續？"
+msgstr "要繼續嗎？"
 
-#: usr/local/bin/chili-clonedisk:2492
+#: usr/local/bin/chili-clonedisk:2476
 msgid "Informações do qemu-img indisponíveis"
 msgstr "qemu-img 資訊不可用"
 
-#: usr/local/bin/chili-clonedisk:2493
+#: usr/local/bin/chili-clonedisk:2477
 msgid "Este programa pode ser redistribuído livremente"
-msgstr "該程式可以自由重新分發"
+msgstr "此程序可以自由重新分發"
 
-#: usr/local/bin/chili-clonedisk:2494
-msgid "sob os termos da Licença Pública Geral GNU"
-msgstr "根據 GNU 通用公共授權的條款"
+#: usr/local/bin/chili-clonedisk:2478
+msgid "sob os termos da Licença MIT"
+msgstr "根據 MIT 許可條款"
 
-#: usr/local/bin/chili-clonedisk:2495
+#: usr/local/bin/chili-clonedisk:2479
 msgid "Este script precisa ser executado como root. Elevando privilégios..."
-msgstr "該腳本需要以 root 身分執行。提升權限..."
+msgstr "此腳本需要以 root 身份執行。正在提升權限..."
 
-#: usr/local/bin/chili-clonedisk:2496
+#: usr/local/bin/chili-clonedisk:2480
 msgid ""
 "Erro: não foi possível elevar os privilégios. Execute manualmente como root."
-msgstr "錯誤：無法提升權限。以 root 身分手動執行。"
+msgstr "錯誤：無法提升權限。請以 root 身份手動執行。"
 
-#: usr/local/bin/chili-clonedisk:2497
+#: usr/local/bin/chili-clonedisk:2481
 msgid "Instalando pacotes necessários"
-msgstr "安裝所需的套件"
+msgstr "安裝必要的套件"
 
-#: usr/local/bin/chili-clonedisk:2498
+#: usr/local/bin/chili-clonedisk:2482
 msgid "Instalando pacotes no"
-msgstr "安裝軟體包"
+msgstr "正在安裝套件於"
 
-#: usr/local/bin/chili-clonedisk:2499
+#: usr/local/bin/chili-clonedisk:2483
 msgid "Falha ao instalar pacotes."
-msgstr "Falha ao instalar pacotes."
+msgstr "安裝套件失敗。"
 
-#: usr/local/bin/chili-clonedisk:2500
+#: usr/local/bin/chili-clonedisk:2484
 msgid "Outra distro:"
-msgstr "其他發行版："
+msgstr "另一個發行版："
 
-#: usr/local/bin/chili-clonedisk:2501
+#: usr/local/bin/chili-clonedisk:2485
 msgid "Não foi possível encontrar o comando"
-msgstr "找不到命令"
+msgstr "無法找到指令"
 
-#: usr/local/bin/chili-clonedisk:2502
+#: usr/local/bin/chili-clonedisk:2486
 msgid "instalar pacote"
-msgstr "安裝包"
+msgstr "安裝套件"
 
-#: usr/local/bin/chili-clonedisk:2503
+#: usr/local/bin/chili-clonedisk:2487
 msgid "IMPOSSÍVEL CONTINUAR"
 msgstr "無法繼續"
 
-#: usr/local/bin/chili-clonedisk:2504
+#: usr/local/bin/chili-clonedisk:2488
 msgid "Este script precisa dos comandos listados acima"
-msgstr "該腳本需要上面列出的命令"
+msgstr "這個腳本需要上述列出的命令"
 
-#: usr/local/bin/chili-clonedisk:2505
+#: usr/local/bin/chili-clonedisk:2489
 msgid "Instale-os e/ou verifique se eles estão em seu"
-msgstr "安裝它們和/或確保它們在您的"
+msgstr "安裝它們和/或檢查它們是否在您的"
 
-#: usr/local/bin/chili-clonedisk:2506
+#: usr/local/bin/chili-clonedisk:2490
 msgid "Deseja instalar os pacotes e suprir os aplicativos necessários?"
-msgstr "您想安裝軟體包並配置必要的應用程式嗎？"
+msgstr "您想安裝所需的套件並提供必要的應用程式嗎？"
 
-#: usr/local/bin/chili-clonedisk:2507
+#: usr/local/bin/chili-clonedisk:2491
 msgid "TERMINAL MUITO PEQUENO"
-msgstr "非常小的航廈"
+msgstr "終端非常小"
 
-#: usr/local/bin/chili-clonedisk:2508
+#: usr/local/bin/chili-clonedisk:2492
 msgid ""
 "Antes de continuar, redimensione seu terminal\\npara que ele meça pelo menos "
 "80 x 24 caracteres"
-msgstr "在繼續之前，請調整終端的大小\\\n以便它至少測量 80 x 24 個字符"
+msgstr "在繼續之前，請調整您的終端，以便它至少有 80 x 24 個字元"
 
-#: usr/local/bin/chili-clonedisk:2509
+#: usr/local/bin/chili-clonedisk:2493
 msgid ""
 "Caso contrário, você não poderá usar as ferramentas de partição de disco"
-msgstr "否則將無法使用磁碟分割工具"
+msgstr "否則，您將無法使用磁碟分割工具"
 
-#: usr/local/bin/chili-clonedisk:2510
+#: usr/local/bin/chili-clonedisk:2494
 msgid "binário não foi localizado no"
-msgstr "找不到二進位文件"
+msgstr "未找到二進位檔"
 
-#: usr/local/bin/chili-clonedisk:2511
+#: usr/local/bin/chili-clonedisk:2495
 msgid "binário não foi localizado na pasta local:"
-msgstr "在本機資料夾中找不到二進位檔案："
+msgstr "在本地資料夾中找不到二進位檔："
 
-#: usr/local/bin/chili-clonedisk:2512
+#: usr/local/bin/chili-clonedisk:2496
 msgid "DICA: instale o pacote chili-utils"
 msgstr "提示：安裝 chili-utils 套件"
 
-#: usr/local/bin/chili-clonedisk:2513
+#: usr/local/bin/chili-clonedisk:2497
 msgid "Entre com as credenciais do servidor SSH de destino e caminho:"
-msgstr "輸入目標 SSH 伺服器憑證和路徑："
+msgstr "輸入目標 SSH 伺服器的憑證和路徑："
 
-#: usr/local/bin/chili-clonedisk:2514
+#: usr/local/bin/chili-clonedisk:2498
 msgid "Usuário Remoto  :"
-msgstr "遠端使用者："
+msgstr "遠端使用者 ："
 
-#: usr/local/bin/chili-clonedisk:2515
+#: usr/local/bin/chili-clonedisk:2499
 msgid "IP do Servidor  :"
-msgstr "IP做伺服器："
+msgstr "伺服器 IP ："
 
-#: usr/local/bin/chili-clonedisk:2516
+#: usr/local/bin/chili-clonedisk:2500
 msgid "Porta SSH       :"
-msgstr "SSH 連接埠："
+msgstr "SSH 埠       :"
 
-#: usr/local/bin/chili-clonedisk:2517
+#: usr/local/bin/chili-clonedisk:2501
 msgid "Arquivo Destino :"
 msgstr "目標檔案："
 
-#: usr/local/bin/chili-clonedisk:2518
+#: usr/local/bin/chili-clonedisk:2502
 msgid "CONFIGURAÇÃO SSH"
-msgstr "SSH 配置"
+msgstr "SSH 設定"
 
-#: usr/local/bin/chili-clonedisk:2519
+#: usr/local/bin/chili-clonedisk:2503
 msgid "Todos os campos devem ser preenchidos! Tente novamente."
-msgstr "所有字段都必须填写！請再試一次。"
+msgstr "所有欄位都必須填寫！請再試一次。"
 
-#: usr/local/bin/chili-clonedisk:2520
+#: usr/local/bin/chili-clonedisk:2504
 msgid "TESTANDO CONEXÃO"
-msgstr "測試連接"
+msgstr "測試連線"
 
-#: usr/local/bin/chili-clonedisk:2521
+#: usr/local/bin/chili-clonedisk:2505
 msgid "Tentando conexão via Chave Pública em"
-msgstr "Tentando conexão via Chave Pública em"
+msgstr "嘗試通過公鑰連接於"
 
-#: usr/local/bin/chili-clonedisk:2522
+#: usr/local/bin/chili-clonedisk:2506
 msgid "ERRO DE REQUISITO"
 msgstr "需求錯誤"
 
-#: usr/local/bin/chili-clonedisk:2523
+#: usr/local/bin/chili-clonedisk:2507
 msgid "O utilitário 'sshpass' não foi encontrado no sistema!"
-msgstr "O utilitário 'sshpass' não foi encontrado no sistema!"
+msgstr "系統中未找到 'sshpass' 工具！"
 
-#: usr/local/bin/chili-clonedisk:2524
+#: usr/local/bin/chili-clonedisk:2508
 msgid ""
 "Instale o pacote 'sshpass' ou configure chaves públicas para habilitar a "
 "clonagem via rede."
-msgstr "安裝“sshpass”軟體包或設定公鑰以啟用網路克隆。"
+msgstr "安裝 'sshpass' 套件或配置公鑰以啟用網路克隆。"
 
-#: usr/local/bin/chili-clonedisk:2525
+#: usr/local/bin/chili-clonedisk:2509
 msgid "AUTENTICAÇÃO REQUERIDA"
-msgstr "需要身份驗證"
+msgstr "需要驗證"
 
-#: usr/local/bin/chili-clonedisk:2526
+#: usr/local/bin/chili-clonedisk:2510
 msgid "A conexão direta por chave falhou.\\nDigite a senha para"
-msgstr "直接鍵連線失敗。 \\\n輸入密碼即可"
+msgstr "透過密鑰的直接連線失敗。\\n請輸入密碼以"
 
-#: usr/local/bin/chili-clonedisk:2527
+#: usr/local/bin/chili-clonedisk:2511
 msgid "TESTANDO SENHA"
 msgstr "測試密碼"
 
-#: usr/local/bin/chili-clonedisk:2528
+#: usr/local/bin/chili-clonedisk:2512
 msgid "Validando senha no servidor remoto..."
-msgstr "正在驗證遠端伺服器上的密碼..."
+msgstr "正在驗證遠端伺服器的密碼..."
 
-#: usr/local/bin/chili-clonedisk:2529
+#: usr/local/bin/chili-clonedisk:2513
 msgid "ERRO DE AUTENTICAÇÃO"
 msgstr "認證錯誤"
 
-#: usr/local/bin/chili-clonedisk:2530
+#: usr/local/bin/chili-clonedisk:2514
 msgid "Senha incorreta ou acesso rejeitado pelo servidor remoto!"
-msgstr "密碼錯誤或存取被遠端伺服器拒絕！"
+msgstr "密碼錯誤或遠端伺服器拒絕存取！"
 
-#: usr/local/bin/chili-clonedisk:2531
+#: usr/local/bin/chili-clonedisk:2515
 msgid "Verifique suas credenciais e tente novamente."
-msgstr "Verifique suas credenciais e tente novamente."
+msgstr "請檢查您的憑證並重試。"
 
-#: usr/local/bin/chili-clonedisk:2532
+#: usr/local/bin/chili-clonedisk:2516
 msgid "FORMATO DE COMPRESSÃO"
 msgstr "壓縮格式"
 
-#: usr/local/bin/chili-clonedisk:2533
+#: usr/local/bin/chili-clonedisk:2517
 msgid "Escolha o formato de saída para a imagem remota:"
-msgstr "選擇遠端影像的輸出格式："
+msgstr "選擇遠端圖像的輸出格式："
 
-#: usr/local/bin/chili-clonedisk:2534
+#: usr/local/bin/chili-clonedisk:2518
 msgid "Otimizado/Adaptativo"
-msgstr "優化/自適應"
+msgstr "最佳化/自適應"
 
-#: usr/local/bin/chili-clonedisk:2535
+#: usr/local/bin/chili-clonedisk:2519
 msgid "Compatibilidade"
 msgstr "相容性"
 
-#: usr/local/bin/chili-clonedisk:2536
+#: usr/local/bin/chili-clonedisk:2520
 msgid "Máxima Compressão"
 msgstr "最大壓縮"
 
-#: usr/local/bin/chili-clonedisk:2537
+#: usr/local/bin/chili-clonedisk:2521
 msgid "Sem compressão (Imagem Raw / bruto)"
-msgstr "無壓縮（原始影像）"
+msgstr "無壓縮（原始影像 / 原始）"
 
-#: usr/local/bin/chili-clonedisk:2538
+#: usr/local/bin/chili-clonedisk:2522
 msgid "SERVIDOR DESTINO :"
 msgstr "目標伺服器："
 
-#: usr/local/bin/chili-clonedisk:2539
+#: usr/local/bin/chili-clonedisk:2523
 msgid "ARQUIVO REMOTO   :"
-msgstr "遠端檔案："
+msgstr "遠端檔案   :"
 
-#: usr/local/bin/chili-clonedisk:2540
+#: usr/local/bin/chili-clonedisk:2524
 msgid "Confirmar o início da clonagem criptografada via rede?"
-msgstr "確認透過網路開始加密克隆？"
+msgstr "確認通過網路開始加密克隆？"
 
-#: usr/local/bin/chili-clonedisk:2541
+#: usr/local/bin/chili-clonedisk:2525
 msgid "Iniciando transmissão de"
 msgstr "開始傳輸"
 
-#: usr/local/bin/chili-clonedisk:2542
+#: usr/local/bin/chili-clonedisk:2526
 msgid "PREPARANDO DESTINO"
 msgstr "準備目的地"
 
-#: usr/local/bin/chili-clonedisk:2543
+#: usr/local/bin/chili-clonedisk:2527
 msgid "Garantindo que o diretório remoto existe..."
 msgstr "確保遠端目錄存在..."
 
-#: usr/local/bin/chili-clonedisk:2544
+#: usr/local/bin/chili-clonedisk:2528
 msgid "ERRO DE DIRETÓRIO"
 msgstr "目錄錯誤"
 
-#: usr/local/bin/chili-clonedisk:2545
+#: usr/local/bin/chili-clonedisk:2529
 msgid "Falha ao criar o diretório remoto:"
-msgstr "建立遠端目錄失敗："
+msgstr "無法建立遠端目錄："
 
-#: usr/local/bin/chili-clonedisk:2546
+#: usr/local/bin/chili-clonedisk:2530
 msgid "Verifique as permissões de escrita do usuário no destino."
-msgstr "檢查使用者對目標的寫入權限。"
+msgstr "請檢查用戶在目標位置的寫入權限。"
 
-#: usr/local/bin/chili-clonedisk:2547
+#: usr/local/bin/chili-clonedisk:2531
 msgid "CLONAGEM REMOTA EM ANDAMENTO"
-msgstr "遠端克隆正在進行中"
+msgstr "遠程克隆進行中"
 
-#: usr/local/bin/chili-clonedisk:2548
+#: usr/local/bin/chili-clonedisk:2532
 msgid "Processando: pv -> conversor/compressor -> SSH -> Rede"
-msgstr "處理：PV -> 轉換器/壓縮機 -> SSH -> 網絡"
+msgstr "處理中：pv -> 轉換器/壓縮機 -> SSH -> 網絡"
 
-#: usr/local/bin/chili-clonedisk:2549
+#: usr/local/bin/chili-clonedisk:2533
 msgid "DESTINO REMOTO :"
-msgstr "遠端目的地："
+msgstr "遠端目的地 ："
 
-#: usr/local/bin/chili-clonedisk:2550
+#: usr/local/bin/chili-clonedisk:2534
 msgid "Resumo da Operação de Rede"
-msgstr "網路運作總結"
+msgstr "網路運作摘要"
 
-#: usr/local/bin/chili-clonedisk:2551
+#: usr/local/bin/chili-clonedisk:2535
 msgid "Clonagem Remota Concluída com Sucesso!"
 msgstr "遠端克隆成功完成！"
 
-#: usr/local/bin/chili-clonedisk:2552
+#: usr/local/bin/chili-clonedisk:2536
 msgid "Origem Local     :"
-msgstr "本地產地："
+msgstr "本地來源     :"
 
-#: usr/local/bin/chili-clonedisk:2553
+#: usr/local/bin/chili-clonedisk:2537
 msgid "Destino Remoto   :"
-msgstr "遠端目的地："
+msgstr "遠端目的地 ："
 
-#: usr/local/bin/chili-clonedisk:2554
+#: usr/local/bin/chili-clonedisk:2538
 msgid "Tamanho Remoto   :"
-msgstr "遙控器尺寸："
+msgstr "遠端大小   :"
 
-#: usr/local/bin/chili-clonedisk:2555
+#: usr/local/bin/chili-clonedisk:2539
 msgid "SELECIONE O DISCO DE ORIGEM PARA REDE"
 msgstr "選擇網路來源磁碟"
 
-#: usr/local/bin/chili-clonedisk:2556
+#: usr/local/bin/chili-clonedisk:2540
 msgid "MENU PRINCIPAL"
-msgstr "菜單校長"
+msgstr "主選單"
 
-#: usr/local/bin/chili-clonedisk:2557
+#: usr/local/bin/chili-clonedisk:2541
 msgid "Remotos salvos"
-msgstr "遙控器已儲存"
+msgstr "遠端已保存"
 
-#: usr/local/bin/chili-clonedisk:2558
+#: usr/local/bin/chili-clonedisk:2542
 msgid "Escolha um remoto salvo ou um novo:"
-msgstr "選擇已儲存的遙控器或新遙控器："
+msgstr "選擇一個已保存的遠端或一個新的："
 
-#: usr/local/bin/chili-clonedisk:2559
+#: usr/local/bin/chili-clonedisk:2543
 msgid "Novo remoto"
 msgstr "新遙控器"
 
-#: usr/local/bin/chili-clonedisk:2560
+#: usr/local/bin/chili-clonedisk:2544
 msgid "Remover"
-msgstr "去除劑"
+msgstr "移除"
 
-#: usr/local/bin/chili-clonedisk:2561
-#, sh-printf-format
+#: usr/local/bin/chili-clonedisk:2545
 msgid "Remover %s da lista de remotos salvos?"
-msgstr "刪除 %s 會給出已儲存遙控器的清單嗎？"
+msgstr "要從已保存的遠端列表中移除 %s 嗎？"
 
-#: usr/local/bin/chili-clonedisk:2562
+#: usr/local/bin/chili-clonedisk:2546
 msgid "copiada"
-msgstr "copiada"
+msgstr "已複製"
 
-#: usr/local/bin/chili-clonedisk:2563
+#: usr/local/bin/chili-clonedisk:2547
 msgid "gravada"
-msgstr "記錄的"
+msgstr "課稅"
 
-#: usr/local/bin/chili-clonedisk:2564
+#: usr/local/bin/chili-clonedisk:2548
 msgid "Acesso por chave"
-msgstr "按鍵訪問"
+msgstr "透過鑰匙存取"
 
-#: usr/local/bin/chili-clonedisk:2565
-#, sh-printf-format
+#: usr/local/bin/chili-clonedisk:2549
 msgid ""
 "Configurar acesso por chave SSH em %s?\\n\\nA chave do root deste computador "
 "é instalada no remoto e os próximos logins não pedem senha. Nenhuma senha é "
 "guardada."
-msgstr "在 %s 上設定 SSH 金鑰存取？ \\\n\\\n該電腦的根密鑰安裝在遠端上，後續登入不需要密碼。不保存密碼。"
+msgstr "在 %s 中設置 SSH 金鑰訪問？\\n\\n此電腦的 root 金鑰會安裝到遠程機器，接下來的登錄將不需要密碼。沒有任何密碼會被保存。"
 
-#: usr/local/bin/chili-clonedisk:2566
+#: usr/local/bin/chili-clonedisk:2550
 msgid "Não perguntar mais"
-msgstr "別再問了"
+msgstr "不要再問了"
 
-#: usr/local/bin/chili-clonedisk:2567
-#, sh-printf-format
+#: usr/local/bin/chili-clonedisk:2551
 msgid ""
 "Acesso por chave configurado em %s. Os próximos logins não pedirão senha."
-msgstr "在 %s 中配置的金鑰存取。下次登入將不會要求輸入密碼。"
+msgstr "透過密鑰的存取已在 %s 設定。接下來的登入將不再要求密碼。"
 
-#: usr/local/bin/chili-clonedisk:2568
+#: usr/local/bin/chili-clonedisk:2552
 msgid ""
 "Não foi possível configurar o acesso por chave. O login continua por senha."
-msgstr "無法配置密鑰存取。透過密碼繼續登入。"
+msgstr "無法設定金鑰存取。登入仍需密碼。"
 
-#: usr/local/bin/chili-clonedisk:2569
+#: usr/local/bin/chili-clonedisk:2553
 msgid "sem sistema de arquivos"
-msgstr "沒有檔案系統"
+msgstr "無檔案系統"
 
-#: usr/local/bin/chili-clonedisk:2570
-#, sh-printf-format
+#: usr/local/bin/chili-clonedisk:2554
 msgid ""
 "O computador remoto %s não tem as ferramentas necessárias para esta operação."
-msgstr "遠端電腦 %s 沒有執行此操作所需的工具。"
+msgstr "遠端電腦 %s 沒有進行此操作所需的工具。"
 
-#: usr/local/bin/chili-clonedisk:2571
-#, sh-printf-format
+#: usr/local/bin/chili-clonedisk:2555
 msgid "O computador remoto %s não tem algumas ferramentas opcionais."
-msgstr "遠端電腦 %s 缺少一些選用工具。"
+msgstr "遠端電腦 %s 缺少一些可選工具。"
 
-#: usr/local/bin/chili-clonedisk:2572
+#: usr/local/bin/chili-clonedisk:2556
 msgid "Obrigatórias (a operação não pode continuar):"
-msgstr "Obrigatórias (a operação não pode continuar):"
+msgstr "必填（操作無法繼續）："
 
-#: usr/local/bin/chili-clonedisk:2573
+#: usr/local/bin/chili-clonedisk:2557
 msgid "Opcionais (a operação continua sem estas etapas):"
-msgstr "可選（無需執行這些步驟即可繼續操作）："
+msgstr "可選（操作在沒有這些步驟的情況下繼續）："
 
-#: usr/local/bin/chili-clonedisk:2574
-#, sh-printf-format
+#: usr/local/bin/chili-clonedisk:2558
 msgid "Para instalar no remoto (%s):"
-msgstr "若要安裝非遠端 (%s)："
+msgstr "要在遠端安裝 (%s):"
 
-#: usr/local/bin/chili-clonedisk:2575
-#, sh-printf-format
+#: usr/local/bin/chili-clonedisk:2559
 msgid "Pacotes a instalar no remoto (%s):"
-msgstr "要在遠端安裝的軟體包 (%s)："
+msgstr "遠端要安裝的套件（%s）："
 
-#: usr/local/bin/chili-clonedisk:2576
-#, sh-printf-format
+#: usr/local/bin/chili-clonedisk:2560
 msgid "Lista salva em: %s"
-msgstr "清單儲存：%s"
+msgstr "列表已保存於：%s"
 
-#: usr/local/bin/chili-clonedisk:2577
+#: usr/local/bin/chili-clonedisk:2561
 msgid "verificar processos usando o disco"
-msgstr "使用磁碟檢查進程"
+msgstr "使用磁碟檢查程序"
 
-#: usr/local/bin/chili-clonedisk:2578
+#: usr/local/bin/chili-clonedisk:2562
 msgid "mostrar tipo e rótulo das partições"
 msgstr "顯示分區類型和標籤"
 
-#: usr/local/bin/chili-clonedisk:2579
+#: usr/local/bin/chili-clonedisk:2563
 msgid "backup da tabela de partições"
-msgstr "分割表備份"
+msgstr "分割區表備份"
 
-#: usr/local/bin/chili-clonedisk:2580
+#: usr/local/bin/chili-clonedisk:2564
 msgid "reler a tabela de partições"
 msgstr "重新讀取分割區表"
 
-#: usr/local/bin/chili-clonedisk:2581
+#: usr/local/bin/chili-clonedisk:2565
 msgid "mostrar o resultado final"
 msgstr "顯示最終結果"
 
-#: usr/local/bin/chili-clonedisk:2582
+#: usr/local/bin/chili-clonedisk:2566
 msgid "hash e verificação da imagem"
-msgstr "hash e verificação da imagem"
+msgstr "雜湊與影像驗證"
 
-#: usr/local/bin/chili-clonedisk:2583
+#: usr/local/bin/chili-clonedisk:2567
 msgid "comprimir/testar no remoto (passa a ser feito aqui)"
-msgstr "遠端壓縮/測試（現在將在此處完成）"
+msgstr "在遠端壓縮/測試（現在改在這裡進行）"
 
-#: usr/local/bin/chili-clonedisk:2584
+#: usr/local/bin/chili-clonedisk:2568
 msgid "conferir espaço livre e FAT32"
 msgstr "檢查可用空間和 FAT32"
 
-#: usr/local/bin/chili-clonedisk:2585
-#, sh-printf-format
+#: usr/local/bin/chili-clonedisk:2569
 msgid "não foi possível verificar se %s está em uso (falta: %s)"
-msgstr "無法檢查 %s 是否正在使用（缺少：%s）"
+msgstr "無法確認 %s 是否正在使用中（缺少：%s）"
 
-#: usr/local/bin/chili-clonedisk:2586
-#, sh-printf-format
+#: usr/local/bin/chili-clonedisk:2570
 msgid ""
 "não foi possível verificar se %s está em uso (a verificação não respondeu)"
-msgstr "無法檢查 %s 是否正在使用（檢查沒有回應）"
+msgstr "無法確認 %s 是否正在使用中（檢查未回應）"
 
-#: usr/local/bin/chili-clonedisk:2587
+#: usr/local/bin/chili-clonedisk:2571
 msgid "Partição local -> Imagem remota"
-msgstr "本機分區 -> 遠端鏡像"
+msgstr "本機分割 -> 遠端映像"
 
-#: usr/local/bin/chili-clonedisk:2588
+#: usr/local/bin/chili-clonedisk:2572
 msgid "clonar partição local para imagem remota"
-msgstr "將本地分區複製到遠端映像"
+msgstr "將本地分區克隆到遠程映像"
 
-#: usr/local/bin/chili-clonedisk:2589
+#: usr/local/bin/chili-clonedisk:2573
 msgid "Partição local -> Partição remota"
-msgstr "本地分區->遠端分區"
+msgstr "本地分區 -> 遠端分區"
 
-#: usr/local/bin/chili-clonedisk:2590
+#: usr/local/bin/chili-clonedisk:2574
 msgid "clonar partição local para partição remota"
-msgstr "將本地分區複製到遠端分區"
+msgstr "將本地分區克隆到遠程分區"
 
-#: usr/local/bin/chili-clonedisk:2591
+#: usr/local/bin/chili-clonedisk:2575
 msgid "Partição remota -> Imagem local"
-msgstr "遠端分區 -> 本機鏡像"
+msgstr "遠端分割區 -> 本地映像"
 
-#: usr/local/bin/chili-clonedisk:2592
+#: usr/local/bin/chili-clonedisk:2576
 msgid "clonar partição remota para imagem local"
-msgstr "將遠端分區複製到本地鏡像"
+msgstr "將遠端分割區複製到本地映像"
 
-#: usr/local/bin/chili-clonedisk:2593
+#: usr/local/bin/chili-clonedisk:2577
 msgid "Partição remota -> Partição local"
-msgstr "遠端分區->本地分區"
+msgstr "遠端分割 -> 本地分割"
 
-#: usr/local/bin/chili-clonedisk:2594
+#: usr/local/bin/chili-clonedisk:2578
 msgid "clonar partição remota para partição local"
-msgstr "將遠端分區克隆到本地分區"
+msgstr "將遠端分割區克隆到本地分割區"
 
-#: usr/local/bin/chili-clonedisk:2595
+#: usr/local/bin/chili-clonedisk:2579
 msgid "Partição remota"
-msgstr "遠端分區"
+msgstr "遠端分割"
 
-#: usr/local/bin/chili-clonedisk:2596
+#: usr/local/bin/chili-clonedisk:2580
 msgid "Verificação de integridade"
 msgstr "完整性檢查"
 
-#: usr/local/bin/chili-clonedisk:2597
+#: usr/local/bin/chili-clonedisk:2581
 msgid "Calculando sha256..."
 msgstr "正在計算 sha256..."
 
-#: usr/local/bin/chili-clonedisk:2598
+#: usr/local/bin/chili-clonedisk:2582
 msgid "Testando o checksum embutido no formato..."
-msgstr "測試格式中內建的校驗和..."
+msgstr "正在测试格式中嵌入的校驗和..."
 
-#: usr/local/bin/chili-clonedisk:2599
+#: usr/local/bin/chili-clonedisk:2583
 msgid "Relendo o destino para comparar..."
-msgstr "重讀命運來比較…"
+msgstr "重新閱讀命運以比較…"
 
-#: usr/local/bin/chili-clonedisk:2600
-#, sh-printf-format
+#: usr/local/bin/chili-clonedisk:2584
 msgid "A imagem %s está corrompida ou foi alterada. Não é seguro gravá-la."
-msgstr "%s 映像已損壞或變更。記錄它並不安全。"
+msgstr "%s 圖像已損壞或已被更改。保存它並不安全。"
 
-#: usr/local/bin/chili-clonedisk:2601
+#: usr/local/bin/chili-clonedisk:2585
 msgid "esperado"
 msgstr "預期的"
 
-#: usr/local/bin/chili-clonedisk:2602
+#: usr/local/bin/chili-clonedisk:2586
 msgid "obtido"
 msgstr "獲得"
 
-#: usr/local/bin/chili-clonedisk:2603
-#, sh-printf-format
+#: usr/local/bin/chili-clonedisk:2587
 msgid "A imagem %s não tem hash guardado (.sha256/.info)."
-msgstr "A imagem %s não tem hash guardado (.sha256/.info)."
+msgstr "圖像 %s 沒有保存的哈希值 (.sha256/.info)。"
 
-#: usr/local/bin/chili-clonedisk:2604
+#: usr/local/bin/chili-clonedisk:2588
 msgid ""
 "Verificado só o checksum embutido no formato: detecta corrupção, mas não uma "
 "troca da imagem."
-msgstr "僅檢查格式中嵌入的校驗和：它檢測損壞，但不檢測影像變更。"
+msgstr "僅檢查嵌入格式中的校驗和：可以檢測損壞，但無法檢測圖像被替換。"
 
-#: usr/local/bin/chili-clonedisk:2605
+#: usr/local/bin/chili-clonedisk:2589
 msgid ""
 "Verificada só a estrutura do qcow2 (qemu-img check); os dados não puderam "
 "ser conferidos."
-msgstr "只檢查了qcow2結構（qemu-img檢查）；無法檢查資料。"
+msgstr "僅檢查了 qcow2 的結構（qemu-img check）；無法驗證數據。"
 
-#: usr/local/bin/chili-clonedisk:2606
+#: usr/local/bin/chili-clonedisk:2590
 msgid "Imagem raw sem hash: não há como verificar se ela está íntegra."
-msgstr "沒有哈希的原始圖像：無法檢查它是否完整。"
+msgstr "未加哈希的原始影像：無法確認其完整性。"
 
-#: usr/local/bin/chili-clonedisk:2607
+#: usr/local/bin/chili-clonedisk:2591
 msgid ""
 "Gerar o .sha256 agora? Ele não prova que a imagem está intacta desde a "
 "criação, mas serve de referência daqui para frente."
-msgstr "現在生成 .sha256 嗎？它並不能證明該圖像自創建以來就完好無損，但可以作為今後的參考。"
+msgstr "現在生成 .sha256 嗎？它不能證明圖像自創建以來保持完整，但可以作為之後的參考。"
 
-#: usr/local/bin/chili-clonedisk:2608
+#: usr/local/bin/chili-clonedisk:2592
 msgid ""
 "Verificar a integridade da imagem antes de gravar? (lê a imagem inteira)"
-msgstr "錄製前檢查影像完整性？ （閱讀整個圖像）"
+msgstr "在寫入前檢查映像完整性？（讀取整個映像）"
 
-#: usr/local/bin/chili-clonedisk:2609
-#, sh-printf-format
+#: usr/local/bin/chili-clonedisk:2593
 msgid "Verificar a gravação? Relê %s (%s) e compara com o que foi gravado."
-msgstr "檢查錄音？重新讀取 %s (%s) 並與記錄的內容進行比較。"
+msgstr "檢查錄音？重新讀取 %s (%s) 並與已錄製的內容比較。"
 
-#: usr/local/bin/chili-clonedisk:2610
-#, sh-printf-format
+#: usr/local/bin/chili-clonedisk:2594
 msgid "Gravação verificada: %s confere com o que foi gravado."
-msgstr "已驗證的錄音：%s 與錄音內容相符。"
+msgstr "錄音已核實：%s 與錄音內容一致。"
 
-#: usr/local/bin/chili-clonedisk:2611
-#, sh-printf-format
+#: usr/local/bin/chili-clonedisk:2595
 msgid ""
 "O conteúdo lido de %s é diferente do que foi gravado! O destino pode estar "
 "com defeito."
-msgstr "從%s讀取的內容與寫入的內容不同！目標可能有故障。"
+msgstr "從 %s 讀取的內容與已保存的內容不同！目標可能有故障。"
 
-#: usr/local/bin/chili-clonedisk:2612
+#: usr/local/bin/chili-clonedisk:2596
 msgid "Sem ficha (.info) para esta imagem."
-msgstr "此圖像沒有插件 (.info)。"
+msgstr "此圖像沒有檔案（.info）。"
 
-#: usr/local/bin/chili-clonedisk:2613
-#, sh-printf-format
+#: usr/local/bin/chili-clonedisk:2597
 msgid ""
 "Não é possível gravar em '%s' (diretório inexistente, somente leitura ou sem "
 "permissão)."
-msgstr "無法寫入「%s」（不存在的目錄，唯讀或未經許可）。"
+msgstr "無法在 '%s' 上進行儲存（目錄不存在、唯讀或無權限）。"
 
-#: usr/local/bin/chili-clonedisk:2614
-#, sh-printf-format
+#: usr/local/bin/chili-clonedisk:2598
 msgid ""
 "'%s' é FAT32, que não aceita arquivos maiores que 4 GiB, e a imagem terá %s. "
 "Escolha outro local ou um formato comprimido."
-msgstr "「%s」是FAT32，不接受大於4 GiB的文件，映像將具有%s。選擇其他位置或壓縮格式。"
+msgstr "'%s' 是 FAT32，無法接受大於 4 GiB 的檔案，而映像檔將有 %s。請選擇其他位置或壓縮格式。"
 
-#: usr/local/bin/chili-clonedisk:2615
-#, sh-printf-format
+#: usr/local/bin/chili-clonedisk:2599
 msgid ""
 "'%s' é FAT32 (limite de 4 GiB por arquivo). A imagem comprimida pode passar "
 "disso e falhar no meio. Prosseguir?"
-msgstr "「%s」是 FAT32（每個檔案 4 GiB 限制）。壓縮影像可能會超出此範圍並在兩者之間失敗。繼續？"
+msgstr "'%s' 是 FAT32（每個文件限制 4 GiB）。壓縮的映像可能會超過這個限制並在中途失敗。是否繼續？"
 
-#: usr/local/bin/chili-clonedisk:2616
-#, sh-printf-format
+#: usr/local/bin/chili-clonedisk:2600
 msgid ""
 "Espaço livre em '%s' (%s) é menor que a origem (%s). A imagem comprimida "
 "pode não caber. Prosseguir?"
-msgstr "“%s”(%s) 中的可用空间小于原点 (%s)。壓縮後的影像可能不適合。繼續？"
+msgstr "'%s' (%s) 的可用空間小於來源 (%s)。壓縮後的影像可能無法存放。是否要繼續？"
+
+#: usr/local/bin/chili-clonedisk:2601
+msgid "Disco local -> Disco remoto"
+msgstr "本地磁碟 -> 遠端磁碟"
+
+#: usr/local/bin/chili-clonedisk:2602
+msgid "clonar disco local para disco remoto"
+msgstr "將本地磁碟複製到遠端磁碟"
+
+#: usr/local/bin/chili-clonedisk:2603
+msgid "O destino %s está em uso e não pode ser sobrescrito:"
+msgstr "目標 %s 正在使用中，無法被覆蓋："
+
+#: usr/local/bin/chili-clonedisk:2604
+msgid "A origem %s está em uso. A cópia pode ficar inconsistente:"
+msgstr "%s 的來源正在使用中。複製可能會不一致："
+
+#: usr/local/bin/chili-clonedisk:2605
+msgid "Libere o disco no computador remoto e tente de novo."
+msgstr "請在遠端電腦上釋放磁碟，然後再試一次。"
+
+#: usr/local/bin/chili-clonedisk:2606
+msgid "%s montado em %s (sistema)"
+msgstr "%s 安裝在 %s（系統）"
+
+#: usr/local/bin/chili-clonedisk:2607
+msgid "%s montado em %s"
+msgstr "%s 安裝在 %s 上"
+
+#: usr/local/bin/chili-clonedisk:2608
+msgid "%s é swap ativa"
+msgstr "%s 是活躍交換"
+
+#: usr/local/bin/chili-clonedisk:2609
+msgid "%s em uso por %s (LVM/LUKS/RAID)"
+msgstr "%s 正由 %s 使用 (LVM/LUKS/RAID)"
+
+#: usr/local/bin/chili-clonedisk:2610
+msgid "%s aberto pelo processo %s (%s)"
+msgstr "%s 由 %s (%s) 過程打開"
+
+#: usr/local/bin/chili-clonedisk:2611
+msgid "%s pertence a um pool ZFS"
+msgstr "%s 屬於一個 ZFS 池"
+
+#: usr/local/bin/chili-clonedisk:2612
+msgid "O arquivo %s já existe. Sobrescrever?"
+msgstr "檔案 %s 已經存在。要覆蓋嗎？"
+
+#: usr/local/bin/chili-clonedisk:2614
+msgid "Disco -> Disco"
+msgstr "唱片 -> 唱片"
+
+#: usr/local/bin/chili-clonedisk:2615
+msgid "clonar disco para outro disco"
+msgstr "將硬碟克隆到另一個硬碟"
+
+#: usr/local/bin/chili-clonedisk:2616
+msgid "Partição -> Partição"
+msgstr "分割 -> 分割"
 
 #: usr/local/bin/chili-clonedisk:2617
-msgid "Disco local -> Disco remoto"
-msgstr "本機磁碟->遠端磁碟"
-
-#: usr/local/bin/chili-clonedisk:2618
-msgid "clonar disco local para disco remoto"
-msgstr "將本機磁碟複製到遠端磁碟"
-
-#: usr/local/bin/chili-clonedisk:2619
-#, sh-printf-format
-msgid "O destino %s está em uso e não pode ser sobrescrito:"
-msgstr "%s 目標正在使用且無法被覆寫："
-
-#: usr/local/bin/chili-clonedisk:2620
-#, sh-printf-format
-msgid "A origem %s está em uso. A cópia pode ficar inconsistente:"
-msgstr "來源 %s 正在使用中。副本可能不一致："
-
-#: usr/local/bin/chili-clonedisk:2621
-msgid "Libere o disco no computador remoto e tente de novo."
-msgstr "釋放遠端電腦上的磁碟並重試。"
-
-#: usr/local/bin/chili-clonedisk:2622
-#, sh-printf-format
-msgid "%s montado em %s (sistema)"
-msgstr "%s 蒙塔多 em %s（系統）"
-
-#: usr/local/bin/chili-clonedisk:2623
-#, sh-printf-format
-msgid "%s montado em %s"
-msgstr "%s 蒙塔多 em %s"
-
-#: usr/local/bin/chili-clonedisk:2624
-#, sh-printf-format
-msgid "%s é swap ativa"
-msgstr "%s é swap ativa"
-
-#: usr/local/bin/chili-clonedisk:2625
-#, sh-printf-format
-msgid "%s em uso por %s (LVM/LUKS/RAID)"
-msgstr "%s 用於 %s (LVM/LUKS/RAID)"
-
-#: usr/local/bin/chili-clonedisk:2626
-#, sh-printf-format
-msgid "%s aberto pelo processo %s (%s)"
-msgstr "%s aberto pelo 流程 %s (%s)"
-
-#: usr/local/bin/chili-clonedisk:2627
-#, sh-printf-format
-msgid "%s pertence a um pool ZFS"
-msgstr "%s 與 um 池 ZFS 相關"
-
-#: usr/local/bin/chili-clonedisk:2628
-#, sh-printf-format
-msgid "O arquivo %s já existe. Sobrescrever?"
-msgstr "檔案 %s 已存在。覆蓋？"
-
-#: usr/local/bin/chili-clonedisk:2630
-msgid "Disco -> Disco"
-msgstr "磁碟 -> 磁碟"
-
-#: usr/local/bin/chili-clonedisk:2631
-msgid "clonar disco para outro disco"
-msgstr "將磁碟複製到另一個磁碟"
-
-#: usr/local/bin/chili-clonedisk:2632
-msgid "Partição -> Partição"
-msgstr "分區 -> 分割區"
-
-#: usr/local/bin/chili-clonedisk:2633
 msgid "clonar partição para outra partição"
 msgstr "將分區克隆到另一個分區"
 
-#: usr/local/bin/chili-clonedisk:2634
+#: usr/local/bin/chili-clonedisk:2618
 msgid "Disco -> Imagem"
-msgstr "磁碟 -> 映像"
+msgstr "光碟 -> 映像"
 
-#: usr/local/bin/chili-clonedisk:2635
+#: usr/local/bin/chili-clonedisk:2619
 msgid "clonar disco para arquivo de imagem"
-msgstr "將磁碟複製到映像文件"
+msgstr "將磁碟複製到映像檔"
 
-#: usr/local/bin/chili-clonedisk:2636
+#: usr/local/bin/chili-clonedisk:2620
 msgid "Partição -> Imagem"
-msgstr "分區 -> 映像"
+msgstr "分割 -> 圖像"
 
-#: usr/local/bin/chili-clonedisk:2637
+#: usr/local/bin/chili-clonedisk:2621
 msgid "clonar partição para arquivo de imagem"
-msgstr "將分區複製到映像文件"
+msgstr "將分區克隆到映像文件"
 
-#: usr/local/bin/chili-clonedisk:2638
+#: usr/local/bin/chili-clonedisk:2622
 msgid "Imagem -> Disco"
 msgstr "影像 -> 光碟"
 
-#: usr/local/bin/chili-clonedisk:2639
+#: usr/local/bin/chili-clonedisk:2623
 msgid "clonar imagem para disco"
 msgstr "將映像複製到磁碟"
 
-#: usr/local/bin/chili-clonedisk:2640
+#: usr/local/bin/chili-clonedisk:2624
 msgid "Imagem -> Partição"
-msgstr "映像 -> 分割區"
+msgstr "映像 -> 分割"
 
-#: usr/local/bin/chili-clonedisk:2641
+#: usr/local/bin/chili-clonedisk:2625
 msgid "clonar imagem para partição"
-msgstr "將映像複製到分割區"
+msgstr "將映像複製到分區"
 
-#: usr/local/bin/chili-clonedisk:2642
+#: usr/local/bin/chili-clonedisk:2626
 msgid "ISO -> Pendrive/Disco"
 msgstr "ISO -> 隨身碟/磁碟"
 
-#: usr/local/bin/chili-clonedisk:2643
+#: usr/local/bin/chili-clonedisk:2627
 msgid "gravar ISO para dar boot"
-msgstr "燒錄 ISO 啟動"
+msgstr "燒錄 ISO 以啟動"
 
-#: usr/local/bin/chili-clonedisk:2644
+#: usr/local/bin/chili-clonedisk:2628
 msgid "Disco local -> Imagem remota"
-msgstr "本機磁碟->遠端鏡像"
+msgstr "本機磁碟 -> 遠端映像"
 
-#: usr/local/bin/chili-clonedisk:2645
+#: usr/local/bin/chili-clonedisk:2629
 msgid "clonar disco local para imagem remota"
-msgstr "將本機磁碟複製到遠端鏡像"
+msgstr "將本地磁碟複製到遠端映像"
 
-#: usr/local/bin/chili-clonedisk:2646
+#: usr/local/bin/chili-clonedisk:2630
 msgid "Imagem remota -> Disco/Partição local"
-msgstr "遠端鏡像 -> 本機磁碟/分割區"
+msgstr "遠端映像 -> 本地磁碟/分割區"
 
-#: usr/local/bin/chili-clonedisk:2647
+#: usr/local/bin/chili-clonedisk:2631
 msgid "clonar imagem remota para disco/partição local"
-msgstr "將遠端鏡像複製到本機磁碟/分割區"
+msgstr "將遠端映像克隆到本地磁碟/分區"
 
-#: usr/local/bin/chili-clonedisk:2648
+#: usr/local/bin/chili-clonedisk:2632
 msgid "Disco remoto -> Imagem local"
-msgstr "遠端磁碟->本機鏡像"
+msgstr "遠端磁碟 -> 本地映像"
 
-#: usr/local/bin/chili-clonedisk:2649
+#: usr/local/bin/chili-clonedisk:2633
 msgid "clonar disco remoto para imagem local"
-msgstr "將遠端磁碟複製到本機鏡像"
+msgstr "將遠端磁碟克隆到本地映像"
 
-#: usr/local/bin/chili-clonedisk:2650
+#: usr/local/bin/chili-clonedisk:2634
 msgid "Disco remoto -> Disco local"
-msgstr "遠端磁碟->本機磁碟"
+msgstr "遠端磁碟 -> 本地磁碟"
 
-#: usr/local/bin/chili-clonedisk:2651
+#: usr/local/bin/chili-clonedisk:2635
 msgid "clonar disco remoto para disco local"
-msgstr "將遠端磁碟複製到本機磁碟"
+msgstr "將遠端磁碟複製到本地磁碟"
 
-#: usr/local/bin/chili-clonedisk:2652
+#: usr/local/bin/chili-clonedisk:2636
 msgid "Clonar (local)"
-msgstr "克隆（本地）"
+msgstr "複製（本地）"
 
-#: usr/local/bin/chili-clonedisk:2653
+#: usr/local/bin/chili-clonedisk:2637
 msgid "Criar imagem"
 msgstr "創建圖像"
 
-#: usr/local/bin/chili-clonedisk:2654
+#: usr/local/bin/chili-clonedisk:2638
 msgid "Restaurar imagem"
-msgstr "恢復影像"
+msgstr "還原影像"
 
-#: usr/local/bin/chili-clonedisk:2655
+#: usr/local/bin/chili-clonedisk:2639
 msgid "Rede (SSH)"
-msgstr "雷德 (SSH)"
+msgstr "網路（SSH）"
 
-#: usr/local/bin/chili-clonedisk:2656
+#: usr/local/bin/chili-clonedisk:2640
 msgid "Escolha a operação"
 msgstr "選擇操作"
 
-#: usr/local/bin/chili-clonedisk:2657
+#: usr/local/bin/chili-clonedisk:2641
 msgid "Entre com as credenciais do servidor SSH:"
-msgstr "輸入您的 SSH 伺服器憑證："
+msgstr "請輸入 SSH 伺服器的憑證："
 
-#: usr/local/bin/chili-clonedisk:2658
+#: usr/local/bin/chili-clonedisk:2642
 msgid ""
 "Para ler discos, o usuário remoto precisa ser root ou ter sudo sem senha."
-msgstr "要讀取磁碟，遠端使用者必須是 root 或具有 sudo（無需密碼）。"
+msgstr "要讀取磁碟，遠端使用者需要是 root 或擁有無需密碼的 sudo 權限。"
 
-#: usr/local/bin/chili-clonedisk:2659
+#: usr/local/bin/chili-clonedisk:2643
 msgid "Nenhum disco encontrado no servidor remoto."
-msgstr "在遠端伺服器上找不到磁碟。"
+msgstr "遠端伺服器未找到任何磁碟。"
 
-#: usr/local/bin/chili-clonedisk:2660
+#: usr/local/bin/chili-clonedisk:2644
 msgid "Disco remoto"
 msgstr "遠端磁碟"
 
-#: usr/local/bin/chili-clonedisk:2661
+#: usr/local/bin/chili-clonedisk:2645
 msgid "em uso"
 msgstr "使用中"
 
-#: usr/local/bin/chili-clonedisk:2662
+#: usr/local/bin/chili-clonedisk:2646
 msgid "Novos UUIDs"
 msgstr "新的 UUID"
 
-#: usr/local/bin/chili-clonedisk:2663
+#: usr/local/bin/chili-clonedisk:2647
 msgid ""
 "O destino ficou com os mesmos identificadores da origem (UUID do sistema de "
 "arquivos, PARTUUID, disk-id e UUID/nome do VG no LVM).\\n\\nGere novos se "
@@ -1066,103 +1034,98 @@ msgid ""
 "destino for substituir a origem ou precisar dar boot: o fstab e o GRUB do "
 "sistema clonado usam esses identificadores.\\n\\nGerar novos UUIDs no "
 "destino?"
-msgstr "目標具有與來源相同的識別碼（LVM 中的檔案系統 UUID、PARTUUID、磁碟 ID 和 UUID/VG 名稱）。 \\\n\\\n如果來源和目標要連接到同一台機器，則產生新的：否則系統可能會安裝錯誤的磁碟或 LVM 將報告重複的 PV。 \\\n\\\n如果目標將替換來源或需要啟動，則不要產生：克隆系統的 fstab 和 GRUB 使用這些識別碼。 \\\n\\\n在目標上產生新的 UUID？"
+msgstr "目標保留了與來源相同的識別符（檔案系統 UUID、PARTUUID、磁碟 ID 以及 LVM 的 VG UUID/名稱）。\\n\\n如果來源和目標將在同一台機器上連接，請生成新的識別符：否則系統可能會掛載錯誤的磁碟，或 LVM 報告 PV 重複。\\n\\n如果目標是替換來源或需要開機，不要生成新的識別符：因為克隆系統的 fstab 和 GRUB 使用這些識別符。\\n\\n是否在目標上生成新的 UUID？"
 
-#: usr/local/bin/chili-clonedisk:2664
+#: usr/local/bin/chili-clonedisk:2648
 msgid "Nenhum identificador encontrado para alterar."
-msgstr "沒有發現標識符發生變化。"
+msgstr "未找到可更改的識別碼。"
 
-#: usr/local/bin/chili-clonedisk:2665
+#: usr/local/bin/chili-clonedisk:2649
 msgid "Entre com as credenciais do servidor SSH e o caminho da imagem:"
-msgstr "輸入您的 SSH 伺服器憑證和影像路徑："
+msgstr "輸入 SSH 伺服器的憑證和映像檔路徑："
 
-#: usr/local/bin/chili-clonedisk:2666
+#: usr/local/bin/chili-clonedisk:2650
 msgid "Arquivo Remoto  :"
-msgstr "遠端檔案："
+msgstr "遠端檔案 ："
 
-#: usr/local/bin/chili-clonedisk:2667
+#: usr/local/bin/chili-clonedisk:2651
 msgid ""
 "Imagens QCOW2 não podem ser restauradas direto pela rede. Copie o arquivo "
 "para esta máquina e use Imagem para Disco/Partição."
-msgstr "QCOW2 影像無法直接透過網路恢復。將檔案複製到本機並使用映像到磁碟/分割區。"
+msgstr "QCOW2 映像無法直接通過網路恢復。請將檔案複製到這台機器上，然後使用映像到磁碟/分割區。"
 
-#: usr/local/bin/chili-clonedisk:2668
-#, sh-printf-format
+#: usr/local/bin/chili-clonedisk:2652
 msgid "Arquivo remoto não encontrado ou sem permissão de leitura: %s"
-msgstr "找不到遠端檔案或沒有讀取權限：%s"
+msgstr "遠端檔案未找到或無讀取權限：%s"
 
-#: usr/local/bin/chili-clonedisk:2669
+#: usr/local/bin/chili-clonedisk:2653
 msgid "Restaurar em"
-msgstr "恢復到"
+msgstr "還原至"
 
-#: usr/local/bin/chili-clonedisk:2670
+#: usr/local/bin/chili-clonedisk:2654
 msgid "Disco inteiro"
-msgstr "整張光碟"
+msgstr "整張專輯"
 
-#: usr/local/bin/chili-clonedisk:2671
+#: usr/local/bin/chili-clonedisk:2655
 msgid "Partição"
 msgstr "分割"
 
-#: usr/local/bin/chili-clonedisk:2672
-#, sh-printf-format
+#: usr/local/bin/chili-clonedisk:2656
 msgid "A imagem (%s) é maior que o destino (%s). Prosseguir?"
-msgstr "图像 (%s) 大于目标 (%s)。繼續？"
+msgstr "圖片 (%s) 比目標 (%s) 大。要繼續嗎？"
 
-#: usr/local/bin/chili-clonedisk:2673
+#: usr/local/bin/chili-clonedisk:2657
 msgid "Uso:"
-msgstr "使用："
+msgstr "用法："
 
-#: usr/local/bin/chili-clonedisk:2674
+#: usr/local/bin/chili-clonedisk:2658
 msgid "sem parâmetros, abre a interface (dialog)"
-msgstr "不含參數，開啟介面（對話框）"
+msgstr "沒有參數，打開介面（對話框）"
 
-#: usr/local/bin/chili-clonedisk:2675
+#: usr/local/bin/chili-clonedisk:2659
 msgid "exibir esta ajuda e sair"
 msgstr "顯示此幫助並退出"
 
-#: usr/local/bin/chili-clonedisk:2676
+#: usr/local/bin/chili-clonedisk:2660
 msgid "mostrar versão"
 msgstr "顯示版本"
 
-#: usr/local/bin/chili-clonedisk:2677
+#: usr/local/bin/chili-clonedisk:2661
 msgid "Idioma da interface"
 msgstr "介面語言"
 
-#: usr/local/bin/chili-clonedisk:2678
+#: usr/local/bin/chili-clonedisk:2662
 msgid "Escolha o idioma:"
 msgstr "選擇語言："
 
-#: usr/local/bin/chili-clonedisk:2679
-#, sh-printf-format
+#: usr/local/bin/chili-clonedisk:2663
 msgid ""
 "O destino '%s' está no próprio dispositivo de origem (%s). Escolha outro "
 "local."
-msgstr "目標「%s」位於來源設備本身 (%s) 上。選擇另一個位置。"
+msgstr "目的地 '%s' 位於來源裝置本身 (%s)。請選擇其他位置。"
 
-#: usr/local/bin/chili-clonedisk:2680
-#, sh-printf-format
+#: usr/local/bin/chili-clonedisk:2664
 msgid ""
 "Espaço livre insuficiente em '%s': necessário %s, disponível %s. Escolha "
 "outro local."
-msgstr "「%s」的可用空間不足：需要 %s，可用 %s。選擇另一個位置。"
+msgstr "'%s' 的可用空間不足：需要 %s，可用 %s。請選擇其他位置。"
 
-#: usr/local/bin/chili-clonedisk:2681
-#, sh-printf-format
+#: usr/local/bin/chili-clonedisk:2665
 msgid "Falha na conversão para QCOW2. O arquivo RAW foi mantido em '%s'."
-msgstr "轉換到 QCOW2 失敗。 RAW 檔案儲存在「%s」。"
+msgstr "轉換為 QCOW2 失敗。RAW 檔案已保留在 '%s'。"
 
-#: usr/local/bin/chili-clonedisk:2682
+#: usr/local/bin/chili-clonedisk:2666
 msgid "Falha na clonagem!"
-msgstr "克隆失敗！"
+msgstr "複製失敗！"
 
-#: usr/local/bin/chili-clonedisk:2683
+#: usr/local/bin/chili-clonedisk:2667
 msgid "Falha na clonagem remota!"
-msgstr "遠程克隆失敗！"
+msgstr "遠端克隆失敗！"
 
-#: usr/local/bin/chili-clonedisk:2684
+#: usr/local/bin/chili-clonedisk:2668
 msgid "instalação automática não suportada. Instale manualmente:"
-msgstr "不支援自動安裝。手動安裝："
+msgstr "不支援自動安裝。請手動安裝："
 
-#: usr/local/bin/chili-clonedisk:2691
+#: usr/local/bin/chili-clonedisk:2675
 msgid "_"
 msgstr "_"

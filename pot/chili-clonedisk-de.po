@@ -1,1063 +1,1031 @@
-# Chili Tradutor Go - 2.1.24-20260816
+# Chili Tradutor Go - 2.1.30-20260928
 # Copyright (C) 2019-2026 Vilmar Catafesta <vcatafesta@gmail.com>
-# This file is distributed under the same license as the chili-tradutor-go package.
+# This file is distributed under the same license as the chili-clonedisk package.
 msgid ""
 msgstr ""
-"Project-Id-Version: chili-tradutor-go 2.1.24-20260816\n"
-"POT-Creation-Date: 2026-09-27 15:26-0400\n"
-"PO-Revision-Date: 2026-09-27 15:26-0400\n"
+"Project-Id-Version: chili-clonedisk\n"
+"POT-Creation-Date: 2026-12-03 02:29-0400\n"
+"PO-Revision-Date: 2026-12-03 02:29-0400\n"
 "Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
-"Language-Team: Portuguese <https://github.com/chililinux/chili-tradutor-go>\n"
+"Language-Team: de <https://github.com/chililinux/chili-tradutor-go>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Language: de\n"
-"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
-#: usr/local/bin/chili-clonedisk:60
+#: usr/local/bin/chili-clonedisk:42
 msgid "findmnt"
 msgstr "findmnt"
 
-#: usr/local/bin/chili-clonedisk:2408
+#: usr/local/bin/chili-clonedisk:2392
 msgid "Clonar Disco para Imagem"
-msgstr "Klonen Sie die Festplatte auf das Image"
+msgstr "Festplatte in ein Image klonen"
 
-#: usr/local/bin/chili-clonedisk:2409
+#: usr/local/bin/chili-clonedisk:2393
 msgid "Clonar Partição para Imagem"
-msgstr "Partition auf Image klonen"
+msgstr "Partition in ein Image klonen"
 
-#: usr/local/bin/chili-clonedisk:2410
+#: usr/local/bin/chili-clonedisk:2394
 msgid "Listar Discos"
-msgstr "Discs auflisten"
+msgstr "Datenträger auflisten"
 
-#: usr/local/bin/chili-clonedisk:2413
+#: usr/local/bin/chili-clonedisk:2397
 msgid "Escolha o tipo de clone"
 msgstr "Wählen Sie den Klontyp"
 
-#: usr/local/bin/chili-clonedisk:2414
+#: usr/local/bin/chili-clonedisk:2398
 msgid "** AVISO **"
-msgstr "** BEACHTEN **"
+msgstr "** WARNUNG **"
 
-#: usr/local/bin/chili-clonedisk:2415
+#: usr/local/bin/chili-clonedisk:2399
 msgid "Necessário desmontar as partições abaixo antes de prosseguir"
-msgstr "Sie müssen die folgenden Partitionen aushängen, bevor Sie fortfahren"
+msgstr "Es ist erforderlich, die folgenden Partitionen zu demontieren, bevor Sie fortfahren"
 
-#: usr/local/bin/chili-clonedisk:2416
+#: usr/local/bin/chili-clonedisk:2400
 msgid "Desmontar ?"
-msgstr "Zerlegen?"
+msgstr "Demontieren?"
 
-#: usr/local/bin/chili-clonedisk:2417
+#: usr/local/bin/chili-clonedisk:2401
 msgid "ERRO"
 msgstr "FEHLER"
 
-#: usr/local/bin/chili-clonedisk:2418
+#: usr/local/bin/chili-clonedisk:2402
 msgid "Info disco"
-msgstr "Info-Disco"
+msgstr "CD-Info"
 
-#: usr/local/bin/chili-clonedisk:2419
+#: usr/local/bin/chili-clonedisk:2403
 msgid "DISCO DE DESTINO"
 msgstr "ZIELFESTPLATTE"
 
-#: usr/local/bin/chili-clonedisk:2420
+#: usr/local/bin/chili-clonedisk:2404
 msgid "Escolha o disco ORIGEM"
-msgstr "Wählen Sie die SOURCE-Festplatte"
+msgstr "Wählen Sie die QUELLE-Diskette"
 
-#: usr/local/bin/chili-clonedisk:2421
+#: usr/local/bin/chili-clonedisk:2405
 msgid "Escolha o disco DESTINO"
 msgstr "Wählen Sie die Zieldiskette"
 
-#: usr/local/bin/chili-clonedisk:2422
+#: usr/local/bin/chili-clonedisk:2406
 msgid "Escolha a partição ORIGEM"
-msgstr "Wählen Sie die ORIGIN-Partition"
+msgstr "Wählen Sie die QUELLPARTITION"
 
-#: usr/local/bin/chili-clonedisk:2423
+#: usr/local/bin/chili-clonedisk:2407
 msgid "Escolha a partição DESTINO"
-msgstr "Wählen Sie die DESTINATION-Partition"
+msgstr "Wählen Sie die ZIEL-Partition"
 
-#: usr/local/bin/chili-clonedisk:2424
+#: usr/local/bin/chili-clonedisk:2408
 msgid "Sim"
-msgstr "Sim"
+msgstr "Ja"
 
-#: usr/local/bin/chili-clonedisk:2425
+#: usr/local/bin/chili-clonedisk:2409
 msgid "Não"
-msgstr "NEIN"
+msgstr "Nein"
 
-#: usr/local/bin/chili-clonedisk:2426
+#: usr/local/bin/chili-clonedisk:2410
 msgid "Seletor de temas da interface (dialog)"
-msgstr "Themenauswahl für die Benutzeroberfläche (Dialog)"
+msgstr "Themenauswahl der Benutzeroberfläche (Dialog)"
 
-#: usr/local/bin/chili-clonedisk:2428
+#: usr/local/bin/chili-clonedisk:2412
 msgid "Use as teclas"
-msgstr "Verwendung als Teclas"
+msgstr "Verwenden Sie die Tasten"
 
-#: usr/local/bin/chili-clonedisk:2429
+#: usr/local/bin/chili-clonedisk:2413
 msgid "PARA CIMA"
 msgstr "NACH OBEN"
 
-#: usr/local/bin/chili-clonedisk:2430
+#: usr/local/bin/chili-clonedisk:2414
 msgid "e"
 msgstr "e"
 
-#: usr/local/bin/chili-clonedisk:2431
+#: usr/local/bin/chili-clonedisk:2415
 msgid "PARA BAIXO"
-msgstr "RUNTER"
+msgstr "NACH UNTEN"
 
-#: usr/local/bin/chili-clonedisk:2432
+#: usr/local/bin/chili-clonedisk:2416
 msgid "para navegar"
-msgstr "navigieren"
+msgstr "zum Navigieren"
 
-#: usr/local/bin/chili-clonedisk:2433
+#: usr/local/bin/chili-clonedisk:2417
 msgid "Use"
-msgstr "Verwenden"
+msgstr "Benutzen"
 
-#: usr/local/bin/chili-clonedisk:2434
+#: usr/local/bin/chili-clonedisk:2418
 msgid "para alternar entre os botões"
 msgstr "um zwischen den Tasten zu wechseln"
 
-#: usr/local/bin/chili-clonedisk:2435
+#: usr/local/bin/chili-clonedisk:2419
 msgid "para selecionar|aceitar"
-msgstr "auswählen|annehmen"
+msgstr "zum Auswählen|Akzeptieren"
 
-#: usr/local/bin/chili-clonedisk:2442
+#: usr/local/bin/chili-clonedisk:2426
 msgid "ORIGEM e DESTINO não podem ser o mesmo dispositivo"
-msgstr "ORIGIN und DESTINATION dürfen nicht dasselbe Gerät sein"
+msgstr "URSPRUNG und ZIEL dürfen nicht dasselbe Gerät sein"
 
-#: usr/local/bin/chili-clonedisk:2443
+#: usr/local/bin/chili-clonedisk:2427
 msgid "Executando clonagem de disco"
-msgstr "Durchführen des Klonens von Datenträgern"
+msgstr "Festplattenklon durchführen"
 
-#: usr/local/bin/chili-clonedisk:2444
+#: usr/local/bin/chili-clonedisk:2428
 msgid "Selecionar"
-msgstr "Wählen"
+msgstr "Auswählen"
 
-#: usr/local/bin/chili-clonedisk:2445
+#: usr/local/bin/chili-clonedisk:2429
 msgid "Sair"
-msgstr "Ausgehen"
+msgstr "Verlassen"
 
-#: usr/local/bin/chili-clonedisk:2446
+#: usr/local/bin/chili-clonedisk:2430
 msgid "Voltar"
-msgstr "Zurückgehen"
+msgstr "Zurück"
 
-#: usr/local/bin/chili-clonedisk:2447
+#: usr/local/bin/chili-clonedisk:2431
 msgid "DISCO DE ORIGEM"
-msgstr "QUELLENFESTPLATTE"
+msgstr "URSPRUNGSPLATTE"
 
-#: usr/local/bin/chili-clonedisk:2448
+#: usr/local/bin/chili-clonedisk:2432
 msgid "PARTIÇÃO DE ORIGEM"
-msgstr "QUELLPARTITION"
+msgstr "URSPRUNGSABTEILUNG"
 
-#: usr/local/bin/chili-clonedisk:2449
+#: usr/local/bin/chili-clonedisk:2433
 msgid "PARTIÇÃO DE DESTINO"
 msgstr "ZIELPARTITION"
 
-#: usr/local/bin/chili-clonedisk:2450
+#: usr/local/bin/chili-clonedisk:2434
 msgid "AVISO!"
-msgstr "BEACHTEN!"
+msgstr "WARNUNG!"
 
-#: usr/local/bin/chili-clonedisk:2450
+#: usr/local/bin/chili-clonedisk:2434
 msgid "Todos os dados disco/partição de DESTINO abaixo serão perdidos!"
-msgstr "Alle unten aufgeführten DESTINATION-Festplatten-/Partitionsdaten gehen verloren!"
+msgstr "Alle unten stehenden Zieldaten der Festplatte/Partition gehen verloren!"
 
-#: usr/local/bin/chili-clonedisk:2451
+#: usr/local/bin/chili-clonedisk:2435
 msgid "Continuar com a clonagem"
-msgstr "Fahren Sie mit dem Klonen fort"
+msgstr "Mit dem Klonen fortfahren"
 
-#: usr/local/bin/chili-clonedisk:2452
+#: usr/local/bin/chili-clonedisk:2436
 msgid "IMAGEM ORIGEM"
-msgstr "QUELLBILD"
+msgstr "URBILD"
 
-#: usr/local/bin/chili-clonedisk:2453
+#: usr/local/bin/chili-clonedisk:2437
 msgid "IMAGEM DESTINO"
 msgstr "ZIELBILD"
 
-#: usr/local/bin/chili-clonedisk:2454
+#: usr/local/bin/chili-clonedisk:2438
 msgid "Clonagem concluída!"
 msgstr "Klonen abgeschlossen!"
 
-#: usr/local/bin/chili-clonedisk:2455
+#: usr/local/bin/chili-clonedisk:2439
 msgid "para"
-msgstr "Zu"
+msgstr "für"
 
-#: usr/local/bin/chili-clonedisk:2458
+#: usr/local/bin/chili-clonedisk:2442
 msgid "S"
 msgstr "S"
 
-#: usr/local/bin/chili-clonedisk:2459
+#: usr/local/bin/chili-clonedisk:2443
 msgid "n"
-msgstr "N"
+msgstr "n"
 
-#: usr/local/bin/chili-clonedisk:2460
+#: usr/local/bin/chili-clonedisk:2444
 msgid "Data/hora de início"
 msgstr "Startdatum/-uhrzeit"
 
-#: usr/local/bin/chili-clonedisk:2461
+#: usr/local/bin/chili-clonedisk:2445
 msgid "Data/hora de término"
-msgstr "Enddatum/Uhrzeit"
+msgstr "Enddatum/-uhrzeit"
 
-#: usr/local/bin/chili-clonedisk:2462
+#: usr/local/bin/chili-clonedisk:2446
 msgid "Tempo decorrido"
 msgstr "Verstrichene Zeit"
 
-#: usr/local/bin/chili-clonedisk:2463
+#: usr/local/bin/chili-clonedisk:2447
 msgid "Dispositivo"
 msgstr "Gerät"
 
-#: usr/local/bin/chili-clonedisk:2464
+#: usr/local/bin/chili-clonedisk:2448
 msgid "Nome"
 msgstr "Name"
 
-#: usr/local/bin/chili-clonedisk:2465
+#: usr/local/bin/chili-clonedisk:2449
 msgid "Transporte"
 msgstr "Transport"
 
-#: usr/local/bin/chili-clonedisk:2466
+#: usr/local/bin/chili-clonedisk:2450
 msgid "Rótulo"
 msgstr "Etikett"
 
-#: usr/local/bin/chili-clonedisk:2467
+#: usr/local/bin/chili-clonedisk:2451
 msgid "Modelo"
 msgstr "Modell"
 
-#: usr/local/bin/chili-clonedisk:2468
+#: usr/local/bin/chili-clonedisk:2452
 msgid "Tamanho"
 msgstr "Größe"
 
-#: usr/local/bin/chili-clonedisk:2469
+#: usr/local/bin/chili-clonedisk:2453
 msgid "Sistema de arquivos"
 msgstr "Dateisystem"
 
-#: usr/local/bin/chili-clonedisk:2470
+#: usr/local/bin/chili-clonedisk:2454
 msgid "Entre com o nome da imagem"
 msgstr "Geben Sie den Namen des Bildes ein"
 
-#: usr/local/bin/chili-clonedisk:2471
+#: usr/local/bin/chili-clonedisk:2455
 msgid "NOME DA IMAGEM"
 msgstr "BILDNAME"
 
-#: usr/local/bin/chili-clonedisk:2472
+#: usr/local/bin/chili-clonedisk:2456
 msgid "Nome da imagem inválido! Tente novamente."
 msgstr "Ungültiger Bildname! Bitte versuchen Sie es erneut."
 
-#: usr/local/bin/chili-clonedisk:2473
-#, sh-printf-format
+#: usr/local/bin/chili-clonedisk:2457
 msgid "Imagem '%s' já existe. Tentar outro nome?"
-msgstr "Bild „%s“ existiert bereits. Versuchen Sie es mit einem anderen Namen?"
+msgstr "Bild '%s' existiert bereits. Anderen Namen versuchen?"
 
-#: usr/local/bin/chili-clonedisk:2474
+#: usr/local/bin/chili-clonedisk:2458
 msgid "FORMATO DA IMAGEM"
 msgstr "BILDFORMAT"
 
-#: usr/local/bin/chili-clonedisk:2475
+#: usr/local/bin/chili-clonedisk:2459
 msgid "Escolha o formato e compressão da imagem de destino:"
-msgstr "Wählen Sie das Format und die Komprimierung des Zielbilds:"
+msgstr "Wählen Sie das Format und die Kompression des Zielbildes:"
 
-#: usr/local/bin/chili-clonedisk:2476
+#: usr/local/bin/chili-clonedisk:2460
 msgid "Imagem Bruta"
 msgstr "Rohbild"
 
-#: usr/local/bin/chili-clonedisk:2477
+#: usr/local/bin/chili-clonedisk:2461
 msgid "Imagem Comprimida"
 msgstr "Komprimiertes Bild"
 
-#: usr/local/bin/chili-clonedisk:2478
-#, sh-printf-format
+#: usr/local/bin/chili-clonedisk:2462
 msgid "Erro: O utilitário '%s' não está instalado no sistema."
-msgstr "Fehler: Das Dienstprogramm „%s“ ist nicht auf dem System installiert."
+msgstr "Fehler: Das Dienstprogramm '%s' ist nicht auf dem System installiert."
 
-#: usr/local/bin/chili-clonedisk:2479
+#: usr/local/bin/chili-clonedisk:2463
 msgid "Convertendo para QCOW2..."
-msgstr "Konvertierung in QCOW2..."
+msgstr "In QCOW2 konvertieren..."
 
-#: usr/local/bin/chili-clonedisk:2480
+#: usr/local/bin/chili-clonedisk:2464
 msgid "Origem"
 msgstr "Herkunft"
 
-#: usr/local/bin/chili-clonedisk:2481
+#: usr/local/bin/chili-clonedisk:2465
 msgid "Destino"
-msgstr "Ziel"
+msgstr "Schicksal"
 
-#: usr/local/bin/chili-clonedisk:2482
+#: usr/local/bin/chili-clonedisk:2466
 msgid "Aguarde, esta operação pode levar alguns minutos..."
 msgstr "Bitte warten Sie, dieser Vorgang kann einige Minuten dauern..."
 
-#: usr/local/bin/chili-clonedisk:2483
+#: usr/local/bin/chili-clonedisk:2467
 msgid "Aguarde, escaneando por imagens..."
-msgstr "Bitte warten, es wird nach Bildern gesucht..."
+msgstr "Bitte warten, scanne nach Bildern..."
 
-#: usr/local/bin/chili-clonedisk:2484
-#, sh-printf-format
+#: usr/local/bin/chili-clonedisk:2468
 msgid "Erro: nenhuma imagem encontrada em '%s'"
-msgstr "Fehler: Keine Bilder in „%s“ gefunden"
+msgstr "Fehler: Kein Bild in '%s' gefunden"
 
-#: usr/local/bin/chili-clonedisk:2485
+#: usr/local/bin/chili-clonedisk:2469
 msgid "Info imagem"
-msgstr "Bildinfo"
+msgstr "Bildinformationen"
 
-#: usr/local/bin/chili-clonedisk:2486
+#: usr/local/bin/chili-clonedisk:2470
 msgid "Imagens encontradas"
-msgstr "Bilder gefunden"
+msgstr "Gefundene Bilder"
 
-#: usr/local/bin/chili-clonedisk:2487
+#: usr/local/bin/chili-clonedisk:2471
 msgid "SELECIONE A IMAGEM DE ORIGEM"
-msgstr "WÄHLEN SIE DAS QUELLBILD"
+msgstr "WÄHLEN SIE DAS URSPRUNGSBILD AUS"
 
-#: usr/local/bin/chili-clonedisk:2488
-#, sh-printf-format
+#: usr/local/bin/chili-clonedisk:2472
 msgid "IMAGENS em %s"
 msgstr "BILDER in %s"
 
-#: usr/local/bin/chili-clonedisk:2489
+#: usr/local/bin/chili-clonedisk:2473
 msgid "O disco de DESTINO é menor que o disco de ORIGEM"
-msgstr "Die DESTINATION-Festplatte ist kleiner als die SOURCE-Festplatte"
+msgstr "Die ZIEL-Scheibe ist kleiner als die URSPRUNGS-Scheibe"
 
-#: usr/local/bin/chili-clonedisk:2490
+#: usr/local/bin/chili-clonedisk:2474
 msgid "A partição de DESTINO é menor que a partição de ORIGEM"
-msgstr "Die DESTINATION-Partition ist kleiner als die SOURCE-Partition"
+msgstr "Die ZIEL-Partition ist kleiner als die QUELL-Partition"
 
-#: usr/local/bin/chili-clonedisk:2491
+#: usr/local/bin/chili-clonedisk:2475
 msgid "Prosseguir?"
 msgstr "Fortfahren?"
 
-#: usr/local/bin/chili-clonedisk:2492
+#: usr/local/bin/chili-clonedisk:2476
 msgid "Informações do qemu-img indisponíveis"
-msgstr "qemu-img-Informationen nicht verfügbar"
+msgstr "Informationen zu qemu-img nicht verfügbar"
 
-#: usr/local/bin/chili-clonedisk:2493
+#: usr/local/bin/chili-clonedisk:2477
 msgid "Este programa pode ser redistribuído livremente"
-msgstr "Dieses Programm darf frei weitergegeben werden"
+msgstr "Dieses Programm kann frei weitergegeben werden"
 
-#: usr/local/bin/chili-clonedisk:2494
-msgid "sob os termos da Licença Pública Geral GNU"
-msgstr "unter den Bedingungen der GNU General Public License"
+#: usr/local/bin/chili-clonedisk:2478
+msgid "sob os termos da Licença MIT"
+msgstr "unter den Bedingungen der MIT-Lizenz"
 
-#: usr/local/bin/chili-clonedisk:2495
+#: usr/local/bin/chili-clonedisk:2479
 msgid "Este script precisa ser executado como root. Elevando privilégios..."
-msgstr "Dieses Skript muss als Root ausgeführt werden. Privilegien erhöhen..."
+msgstr "Dieses Script muss als Root ausgeführt werden. Berechtigungen werden erhöht..."
 
-#: usr/local/bin/chili-clonedisk:2496
+#: usr/local/bin/chili-clonedisk:2480
 msgid ""
 "Erro: não foi possível elevar os privilégios. Execute manualmente como root."
-msgstr "Fehler: Berechtigungen können nicht erhöht werden. Manuell als Root ausführen."
+msgstr "Fehler: Die Privilegien konnten nicht erhöht werden. Bitte führen Sie es manuell als Root aus."
 
-#: usr/local/bin/chili-clonedisk:2497
+#: usr/local/bin/chili-clonedisk:2481
 msgid "Instalando pacotes necessários"
-msgstr "Erforderliche Pakete installieren"
+msgstr "Installation der erforderlichen Pakete"
 
-#: usr/local/bin/chili-clonedisk:2498
+#: usr/local/bin/chili-clonedisk:2482
 msgid "Instalando pacotes no"
-msgstr "Pakete installieren auf"
+msgstr "Pakete installieren in"
 
-#: usr/local/bin/chili-clonedisk:2499
+#: usr/local/bin/chili-clonedisk:2483
 msgid "Falha ao instalar pacotes."
-msgstr "Pakete konnten nicht installiert werden."
+msgstr "Fehler beim Installieren von Paketen."
 
-#: usr/local/bin/chili-clonedisk:2500
+#: usr/local/bin/chili-clonedisk:2484
 msgid "Outra distro:"
-msgstr "Andere Distribution:"
+msgstr "Eine andere Distribution:"
 
-#: usr/local/bin/chili-clonedisk:2501
+#: usr/local/bin/chili-clonedisk:2485
 msgid "Não foi possível encontrar o comando"
-msgstr "Befehl konnte nicht gefunden werden"
+msgstr "Der Befehl konnte nicht gefunden werden"
 
-#: usr/local/bin/chili-clonedisk:2502
+#: usr/local/bin/chili-clonedisk:2486
 msgid "instalar pacote"
 msgstr "Paket installieren"
 
-#: usr/local/bin/chili-clonedisk:2503
+#: usr/local/bin/chili-clonedisk:2487
 msgid "IMPOSSÍVEL CONTINUAR"
-msgstr "UNMÖGLICH, WEITERZUWEISEN"
+msgstr "UNMÖGLICH WEITERZUMACHEN"
 
-#: usr/local/bin/chili-clonedisk:2504
+#: usr/local/bin/chili-clonedisk:2488
 msgid "Este script precisa dos comandos listados acima"
-msgstr "Dieses Skript benötigt die oben aufgeführten Befehle"
+msgstr "Dieses Script benötigt die oben aufgeführten Befehle"
 
-#: usr/local/bin/chili-clonedisk:2505
+#: usr/local/bin/chili-clonedisk:2489
 msgid "Instale-os e/ou verifique se eles estão em seu"
-msgstr "Installieren Sie sie und/oder stellen Sie sicher, dass sie auf Ihrem Computer vorhanden sind"
+msgstr "Installieren Sie sie und/oder überprüfen Sie, ob sie sich in Ihrem befinden"
 
-#: usr/local/bin/chili-clonedisk:2506
+#: usr/local/bin/chili-clonedisk:2490
 msgid "Deseja instalar os pacotes e suprir os aplicativos necessários?"
 msgstr "Möchten Sie die Pakete installieren und die notwendigen Anwendungen bereitstellen?"
 
-#: usr/local/bin/chili-clonedisk:2507
+#: usr/local/bin/chili-clonedisk:2491
 msgid "TERMINAL MUITO PEQUENO"
 msgstr "SEHR KLEINES TERMINAL"
 
-#: usr/local/bin/chili-clonedisk:2508
+#: usr/local/bin/chili-clonedisk:2492
 msgid ""
 "Antes de continuar, redimensione seu terminal\\npara que ele meça pelo menos "
 "80 x 24 caracteres"
-msgstr "Bevor Sie fortfahren, ändern Sie die Größe Ihres Terminals\\\nso dass es mindestens 80 x 24 Zeichen misst"
+msgstr "Bevor Sie fortfahren, ändern Sie die Größe Ihres Terminals, damit es mindestens 80 x 24 Zeichen misst"
 
-#: usr/local/bin/chili-clonedisk:2509
+#: usr/local/bin/chili-clonedisk:2493
 msgid ""
 "Caso contrário, você não poderá usar as ferramentas de partição de disco"
-msgstr "Andernfalls können Sie die Tools zur Festplattenpartitionierung nicht verwenden"
+msgstr "Andernfalls können Sie die Festplattenpartitionswerkzeuge nicht verwenden"
 
-#: usr/local/bin/chili-clonedisk:2510
+#: usr/local/bin/chili-clonedisk:2494
 msgid "binário não foi localizado no"
 msgstr "Binärdatei wurde nicht gefunden in"
 
-#: usr/local/bin/chili-clonedisk:2511
+#: usr/local/bin/chili-clonedisk:2495
 msgid "binário não foi localizado na pasta local:"
 msgstr "Binärdatei wurde im lokalen Ordner nicht gefunden:"
 
-#: usr/local/bin/chili-clonedisk:2512
+#: usr/local/bin/chili-clonedisk:2496
 msgid "DICA: instale o pacote chili-utils"
-msgstr "TIPP: Installieren Sie das chili-utils-Paket"
+msgstr "TIPP: Installieren Sie das Paket chili-utils"
 
-#: usr/local/bin/chili-clonedisk:2513
+#: usr/local/bin/chili-clonedisk:2497
 msgid "Entre com as credenciais do servidor SSH de destino e caminho:"
-msgstr "Geben Sie die Anmeldeinformationen und den Pfad des Ziel-SSH-Servers ein:"
+msgstr "Geben Sie die Anmeldeinformationen des Ziel-SSH-Servers und den Pfad ein:"
 
-#: usr/local/bin/chili-clonedisk:2514
+#: usr/local/bin/chili-clonedisk:2498
 msgid "Usuário Remoto  :"
-msgstr "Remote-Benutzer:"
+msgstr "Remote-Benutzer :"
 
-#: usr/local/bin/chili-clonedisk:2515
+#: usr/local/bin/chili-clonedisk:2499
 msgid "IP do Servidor  :"
-msgstr "IP des Servers:"
+msgstr "Server-IP :"
 
-#: usr/local/bin/chili-clonedisk:2516
+#: usr/local/bin/chili-clonedisk:2500
 msgid "Porta SSH       :"
-msgstr "SSH-Port:"
+msgstr "SSH-Port       :"
 
-#: usr/local/bin/chili-clonedisk:2517
+#: usr/local/bin/chili-clonedisk:2501
 msgid "Arquivo Destino :"
-msgstr "Zieldatei:"
+msgstr "Zieldatei :"
 
-#: usr/local/bin/chili-clonedisk:2518
+#: usr/local/bin/chili-clonedisk:2502
 msgid "CONFIGURAÇÃO SSH"
-msgstr "SSH-KONFIGURATION"
+msgstr "SSH-EINSTELLUNG"
 
-#: usr/local/bin/chili-clonedisk:2519
+#: usr/local/bin/chili-clonedisk:2503
 msgid "Todos os campos devem ser preenchidos! Tente novamente."
-msgstr "Alle Felder müssen ausgefüllt werden! Bitte versuchen Sie es erneut."
+msgstr "Alle Felder müssen ausgefüllt sein! Bitte versuchen Sie es erneut."
 
-#: usr/local/bin/chili-clonedisk:2520
+#: usr/local/bin/chili-clonedisk:2504
 msgid "TESTANDO CONEXÃO"
-msgstr "VERBINDUNG TESTEN"
+msgstr "TESTE DER VERBINDUNG"
 
-#: usr/local/bin/chili-clonedisk:2521
+#: usr/local/bin/chili-clonedisk:2505
 msgid "Tentando conexão via Chave Pública em"
-msgstr "Es wird versucht, eine Verbindung über den öffentlichen Schlüssel herzustellen"
+msgstr "Versuche Verbindung über öffentlichen Schlüssel in"
 
-#: usr/local/bin/chili-clonedisk:2522
+#: usr/local/bin/chili-clonedisk:2506
 msgid "ERRO DE REQUISITO"
 msgstr "ANFORDERUNGSFEHLER"
 
-#: usr/local/bin/chili-clonedisk:2523
+#: usr/local/bin/chili-clonedisk:2507
 msgid "O utilitário 'sshpass' não foi encontrado no sistema!"
-msgstr "Das Dienstprogramm „sshpass“ wurde auf dem System nicht gefunden!"
+msgstr "Das Dienstprogramm 'sshpass' wurde im System nicht gefunden!"
 
-#: usr/local/bin/chili-clonedisk:2524
+#: usr/local/bin/chili-clonedisk:2508
 msgid ""
 "Instale o pacote 'sshpass' ou configure chaves públicas para habilitar a "
 "clonagem via rede."
-msgstr "Installieren Sie das Paket „sshpass“ oder konfigurieren Sie öffentliche Schlüssel, um das Klonen von Netzwerken zu ermöglichen."
+msgstr "Installieren Sie das Paket 'sshpass' oder richten Sie öffentliche Schlüssel ein, um das Klonen über das Netzwerk zu ermöglichen."
 
-#: usr/local/bin/chili-clonedisk:2525
+#: usr/local/bin/chili-clonedisk:2509
 msgid "AUTENTICAÇÃO REQUERIDA"
-msgstr "Authentifizierung erforderlich"
+msgstr "AUTHENTIFIZIERUNG ERFORDERLICH"
 
-#: usr/local/bin/chili-clonedisk:2526
+#: usr/local/bin/chili-clonedisk:2510
 msgid "A conexão direta por chave falhou.\\nDigite a senha para"
-msgstr "Direkte Schlüsselverbindung fehlgeschlagen.\\\nGeben Sie das Passwort ein"
+msgstr "Die Direktverbindung über Schlüssel ist fehlgeschlagen.\\nGeben Sie das Passwort ein für"
 
-#: usr/local/bin/chili-clonedisk:2527
+#: usr/local/bin/chili-clonedisk:2511
 msgid "TESTANDO SENHA"
-msgstr "PASSWORT TESTEN"
+msgstr "TESTET PASSWORT"
 
-#: usr/local/bin/chili-clonedisk:2528
+#: usr/local/bin/chili-clonedisk:2512
 msgid "Validando senha no servidor remoto..."
-msgstr "Passwort auf Remote-Server wird überprüft..."
+msgstr "Passwort auf dem entfernten Server wird überprüft..."
 
-#: usr/local/bin/chili-clonedisk:2529
+#: usr/local/bin/chili-clonedisk:2513
 msgid "ERRO DE AUTENTICAÇÃO"
 msgstr "AUTHENTIFIZIERUNGSFEHLER"
 
-#: usr/local/bin/chili-clonedisk:2530
+#: usr/local/bin/chili-clonedisk:2514
 msgid "Senha incorreta ou acesso rejeitado pelo servidor remoto!"
-msgstr "Falsches Passwort oder Zugriff vom Remote-Server abgelehnt!"
+msgstr "Falsches Passwort oder Zugriff vom entfernten Server verweigert!"
 
-#: usr/local/bin/chili-clonedisk:2531
+#: usr/local/bin/chili-clonedisk:2515
 msgid "Verifique suas credenciais e tente novamente."
-msgstr "Bitte überprüfen Sie Ihre Anmeldedaten und versuchen Sie es erneut."
+msgstr "Überprüfen Sie Ihre Anmeldedaten und versuchen Sie es erneut."
 
-#: usr/local/bin/chili-clonedisk:2532
+#: usr/local/bin/chili-clonedisk:2516
 msgid "FORMATO DE COMPRESSÃO"
 msgstr "KOMPRIMIERUNGSFORMAT"
 
-#: usr/local/bin/chili-clonedisk:2533
+#: usr/local/bin/chili-clonedisk:2517
 msgid "Escolha o formato de saída para a imagem remota:"
-msgstr "Wählen Sie das Ausgabeformat für das Remote-Bild:"
+msgstr "Wählen Sie das Ausgabeformat für das entfernte Bild:"
 
-#: usr/local/bin/chili-clonedisk:2534
+#: usr/local/bin/chili-clonedisk:2518
 msgid "Otimizado/Adaptativo"
 msgstr "Optimiert/Adaptiv"
 
-#: usr/local/bin/chili-clonedisk:2535
+#: usr/local/bin/chili-clonedisk:2519
 msgid "Compatibilidade"
 msgstr "Kompatibilität"
 
-#: usr/local/bin/chili-clonedisk:2536
+#: usr/local/bin/chili-clonedisk:2520
 msgid "Máxima Compressão"
-msgstr "Maximale Komprimierung"
+msgstr "Maximale Kompression"
 
-#: usr/local/bin/chili-clonedisk:2537
+#: usr/local/bin/chili-clonedisk:2521
 msgid "Sem compressão (Imagem Raw / bruto)"
-msgstr "Keine Komprimierung (Rohbild)"
+msgstr "Ohne Kompression (Raw / unbearbeitetes Bild)"
 
-#: usr/local/bin/chili-clonedisk:2538
+#: usr/local/bin/chili-clonedisk:2522
 msgid "SERVIDOR DESTINO :"
-msgstr "ZIELSERVER:"
+msgstr "ZIELSERVER :"
 
-#: usr/local/bin/chili-clonedisk:2539
+#: usr/local/bin/chili-clonedisk:2523
 msgid "ARQUIVO REMOTO   :"
-msgstr "REMOTE-DATEI:"
+msgstr "FERNDATEI   :"
 
-#: usr/local/bin/chili-clonedisk:2540
+#: usr/local/bin/chili-clonedisk:2524
 msgid "Confirmar o início da clonagem criptografada via rede?"
-msgstr "Start des verschlüsselten Klonens über Netzwerk bestätigen?"
+msgstr "Den Start der verschlüsselten Netzwerk-Klonung bestätigen?"
 
-#: usr/local/bin/chili-clonedisk:2541
+#: usr/local/bin/chili-clonedisk:2525
 msgid "Iniciando transmissão de"
-msgstr "Übertragung starten"
+msgstr "Übertragung von"
 
-#: usr/local/bin/chili-clonedisk:2542
+#: usr/local/bin/chili-clonedisk:2526
 msgid "PREPARANDO DESTINO"
-msgstr "ZIEL VORBEREITEN"
+msgstr "BESTIMMUNG VORBEREITEN"
 
-#: usr/local/bin/chili-clonedisk:2543
+#: usr/local/bin/chili-clonedisk:2527
 msgid "Garantindo que o diretório remoto existe..."
-msgstr "Sicherstellen, dass das Remote-Verzeichnis vorhanden ist..."
+msgstr "Sicherstellen, dass das entfernte Verzeichnis existiert..."
 
-#: usr/local/bin/chili-clonedisk:2544
+#: usr/local/bin/chili-clonedisk:2528
 msgid "ERRO DE DIRETÓRIO"
 msgstr "VERZEICHNISFEHLER"
 
-#: usr/local/bin/chili-clonedisk:2545
+#: usr/local/bin/chili-clonedisk:2529
 msgid "Falha ao criar o diretório remoto:"
-msgstr "Remote-Verzeichnis konnte nicht erstellt werden:"
+msgstr "Fehler beim Erstellen des Remote-Verzeichnisses:"
 
-#: usr/local/bin/chili-clonedisk:2546
+#: usr/local/bin/chili-clonedisk:2530
 msgid "Verifique as permissões de escrita do usuário no destino."
-msgstr "Überprüfen Sie die Schreibberechtigungen des Benutzers für das Ziel."
+msgstr "Überprüfen Sie die Schreibberechtigungen des Benutzers am Ziel."
 
-#: usr/local/bin/chili-clonedisk:2547
+#: usr/local/bin/chili-clonedisk:2531
 msgid "CLONAGEM REMOTA EM ANDAMENTO"
-msgstr "REMOTE-KLONEN LÄUFT"
+msgstr "FERNKLONUNG LÄUFT"
 
-#: usr/local/bin/chili-clonedisk:2548
+#: usr/local/bin/chili-clonedisk:2532
 msgid "Processando: pv -> conversor/compressor -> SSH -> Rede"
 msgstr "Verarbeitung: pv -> Konverter/Kompressor -> SSH -> Netzwerk"
 
-#: usr/local/bin/chili-clonedisk:2549
+#: usr/local/bin/chili-clonedisk:2533
 msgid "DESTINO REMOTO :"
-msgstr "ENTFERNTES ZIEL:"
+msgstr "FERNZIEL :"
 
-#: usr/local/bin/chili-clonedisk:2550
+#: usr/local/bin/chili-clonedisk:2534
 msgid "Resumo da Operação de Rede"
-msgstr "Zusammenfassung des Netzwerkbetriebs"
+msgstr "Zusammenfassung des Netzbetriebs"
 
-#: usr/local/bin/chili-clonedisk:2551
+#: usr/local/bin/chili-clonedisk:2535
 msgid "Clonagem Remota Concluída com Sucesso!"
-msgstr "Remote-Klonen erfolgreich abgeschlossen!"
+msgstr "Remote-Klonung erfolgreich abgeschlossen!"
 
-#: usr/local/bin/chili-clonedisk:2552
+#: usr/local/bin/chili-clonedisk:2536
 msgid "Origem Local     :"
-msgstr "Lokaler Ursprung:"
+msgstr "Lokaler Ursprung     :"
 
-#: usr/local/bin/chili-clonedisk:2553
+#: usr/local/bin/chili-clonedisk:2537
 msgid "Destino Remoto   :"
-msgstr "Remote-Ziel:"
+msgstr "Remote-Ziel   :"
 
-#: usr/local/bin/chili-clonedisk:2554
+#: usr/local/bin/chili-clonedisk:2538
 msgid "Tamanho Remoto   :"
-msgstr "Fernbedienungsgröße:"
+msgstr "Remote-Größe   :"
 
-#: usr/local/bin/chili-clonedisk:2555
+#: usr/local/bin/chili-clonedisk:2539
 msgid "SELECIONE O DISCO DE ORIGEM PARA REDE"
-msgstr "WÄHLEN SIE DIE QUELLENFESTPLATTE FÜR DAS NETZWERK"
+msgstr "WÄHLEN SIE DIE QUELLFESTPLATTE FÜR DAS NETZWERK AUS"
 
-#: usr/local/bin/chili-clonedisk:2556
+#: usr/local/bin/chili-clonedisk:2540
 msgid "MENU PRINCIPAL"
-msgstr "Hauptmenü"
+msgstr "HAUPTMENÜ"
 
-#: usr/local/bin/chili-clonedisk:2557
+#: usr/local/bin/chili-clonedisk:2541
 msgid "Remotos salvos"
-msgstr "Fernbedienungen gespeichert"
+msgstr "Gerettete Fernbedienungen"
 
-#: usr/local/bin/chili-clonedisk:2558
+#: usr/local/bin/chili-clonedisk:2542
 msgid "Escolha um remoto salvo ou um novo:"
-msgstr "Wählen Sie eine gespeicherte oder eine neue Fernbedienung:"
+msgstr "Wählen Sie ein gespeichertes Remote oder ein neues:"
 
-#: usr/local/bin/chili-clonedisk:2559
+#: usr/local/bin/chili-clonedisk:2543
 msgid "Novo remoto"
 msgstr "Neue Fernbedienung"
 
-#: usr/local/bin/chili-clonedisk:2560
+#: usr/local/bin/chili-clonedisk:2544
 msgid "Remover"
-msgstr "entfernen"
+msgstr "Entfernen"
 
-#: usr/local/bin/chili-clonedisk:2561
-#, sh-printf-format
+#: usr/local/bin/chili-clonedisk:2545
 msgid "Remover %s da lista de remotos salvos?"
-msgstr "Durch das Entfernen von %s wird eine Liste der gespeicherten Fernbedienungen angezeigt?"
+msgstr "%s aus der Liste der gespeicherten Remotes entfernen?"
 
-#: usr/local/bin/chili-clonedisk:2562
+#: usr/local/bin/chili-clonedisk:2546
 msgid "copiada"
 msgstr "kopiert"
 
-#: usr/local/bin/chili-clonedisk:2563
+#: usr/local/bin/chili-clonedisk:2547
 msgid "gravada"
-msgstr "aufgezeichnet"
+msgstr "besteuert"
 
-#: usr/local/bin/chili-clonedisk:2564
+#: usr/local/bin/chili-clonedisk:2548
 msgid "Acesso por chave"
-msgstr "Schlüsselzugang"
+msgstr "Zugang per Schlüssel"
 
-#: usr/local/bin/chili-clonedisk:2565
-#, sh-printf-format
+#: usr/local/bin/chili-clonedisk:2549
 msgid ""
 "Configurar acesso por chave SSH em %s?\\n\\nA chave do root deste computador "
 "é instalada no remoto e os próximos logins não pedem senha. Nenhuma senha é "
 "guardada."
-msgstr "SSH-Schlüsselzugriff auf %s konfigurieren?\\\n\\\nDer Root-Schlüssel für diesen Computer wird auf der Fernbedienung installiert und für nachfolgende Anmeldungen ist kein Kennwort erforderlich. Es werden keine Passwörter gespeichert."
+msgstr "SSH-Zugang für %s einrichten?\\n\\nDer Root-Schlüssel dieses Computers wird auf dem Remote-Server installiert und die nächsten Anmeldungen erfordern kein Passwort. Kein Passwort wird gespeichert."
 
-#: usr/local/bin/chili-clonedisk:2566
+#: usr/local/bin/chili-clonedisk:2550
 msgid "Não perguntar mais"
-msgstr "Fragen Sie nicht mehr"
+msgstr "Nicht mehr fragen"
 
-#: usr/local/bin/chili-clonedisk:2567
-#, sh-printf-format
+#: usr/local/bin/chili-clonedisk:2551
 msgid ""
 "Acesso por chave configurado em %s. Os próximos logins não pedirão senha."
-msgstr "Schlüsselzugriff konfiguriert in %s. Bei den nächsten Anmeldungen wird kein Passwort abgefragt."
+msgstr "Zugang per Schlüssel in %s konfiguriert. Die nächsten Anmeldungen werden kein Passwort verlangen."
 
-#: usr/local/bin/chili-clonedisk:2568
+#: usr/local/bin/chili-clonedisk:2552
 msgid ""
 "Não foi possível configurar o acesso por chave. O login continua por senha."
-msgstr "Schlüsselzugriff kann nicht konfiguriert werden. Die Anmeldung erfolgt weiterhin über das Passwort."
+msgstr "Es war nicht möglich, den Zugriff über Schlüssel einzurichten. Die Anmeldung erfolgt weiterhin über Passwort."
 
-#: usr/local/bin/chili-clonedisk:2569
+#: usr/local/bin/chili-clonedisk:2553
 msgid "sem sistema de arquivos"
-msgstr "kein Dateisystem"
+msgstr "ohne Dateisystem"
 
-#: usr/local/bin/chili-clonedisk:2570
-#, sh-printf-format
+#: usr/local/bin/chili-clonedisk:2554
 msgid ""
 "O computador remoto %s não tem as ferramentas necessárias para esta operação."
-msgstr "Der Remote-Computer %s verfügt nicht über die erforderlichen Tools für diesen Vorgang."
+msgstr "Der Remote-Computer %s hat nicht die notwendigen Werkzeuge für diese Operation."
 
-#: usr/local/bin/chili-clonedisk:2571
-#, sh-printf-format
+#: usr/local/bin/chili-clonedisk:2555
 msgid "O computador remoto %s não tem algumas ferramentas opcionais."
-msgstr "Auf dem Remote-Computer %s fehlen einige optionale Tools."
+msgstr "Der Remote-Computer %s hat einige optionale Werkzeuge nicht."
 
-#: usr/local/bin/chili-clonedisk:2572
+#: usr/local/bin/chili-clonedisk:2556
 msgid "Obrigatórias (a operação não pode continuar):"
 msgstr "Obligatorisch (der Vorgang kann nicht fortgesetzt werden):"
 
-#: usr/local/bin/chili-clonedisk:2573
+#: usr/local/bin/chili-clonedisk:2557
 msgid "Opcionais (a operação continua sem estas etapas):"
-msgstr "Optional (der Vorgang wird ohne diese Schritte fortgesetzt):"
+msgstr "Optionale Schritte (der Vorgang wird ohne diese Schritte fortgesetzt):"
 
-#: usr/local/bin/chili-clonedisk:2574
-#, sh-printf-format
+#: usr/local/bin/chili-clonedisk:2558
 msgid "Para instalar no remoto (%s):"
-msgstr "So installieren Sie nicht remote (%s):"
+msgstr "Um auf dem Remote-Gerät zu installieren (%s):"
 
-#: usr/local/bin/chili-clonedisk:2575
-#, sh-printf-format
+#: usr/local/bin/chili-clonedisk:2559
 msgid "Pacotes a instalar no remoto (%s):"
-msgstr "Auf der Fernbedienung zu installierende Pakete (%s):"
+msgstr "Pakete, die auf dem Remote installiert werden sollen (%s):"
 
-#: usr/local/bin/chili-clonedisk:2576
-#, sh-printf-format
+#: usr/local/bin/chili-clonedisk:2560
 msgid "Lista salva em: %s"
-msgstr "Liste speichern: %s"
+msgstr "Liste gespeichert in: %s"
 
-#: usr/local/bin/chili-clonedisk:2577
+#: usr/local/bin/chili-clonedisk:2561
 msgid "verificar processos usando o disco"
-msgstr "Überprüfen Sie Prozesse mithilfe der Festplatte"
+msgstr "Prozesse mit der Festplatte überprüfen"
 
-#: usr/local/bin/chili-clonedisk:2578
+#: usr/local/bin/chili-clonedisk:2562
 msgid "mostrar tipo e rótulo das partições"
-msgstr "Partitionstyp und -bezeichnung anzeigen"
+msgstr "Typ und Etikett der Partitionen anzeigen"
 
-#: usr/local/bin/chili-clonedisk:2579
+#: usr/local/bin/chili-clonedisk:2563
 msgid "backup da tabela de partições"
-msgstr "Sicherung der Partitionstabelle"
+msgstr "Backup der Partitionstabelle"
 
-#: usr/local/bin/chili-clonedisk:2580
+#: usr/local/bin/chili-clonedisk:2564
 msgid "reler a tabela de partições"
-msgstr "Lesen Sie die Partitionstabelle erneut"
+msgstr "die Partitionstabelle neu einlesen"
 
-#: usr/local/bin/chili-clonedisk:2581
+#: usr/local/bin/chili-clonedisk:2565
 msgid "mostrar o resultado final"
 msgstr "das Endergebnis zeigen"
 
-#: usr/local/bin/chili-clonedisk:2582
+#: usr/local/bin/chili-clonedisk:2566
 msgid "hash e verificação da imagem"
-msgstr "Bild-Hash und Verifizierung"
+msgstr "Hash und Bildüberprüfung"
 
-#: usr/local/bin/chili-clonedisk:2583
+#: usr/local/bin/chili-clonedisk:2567
 msgid "comprimir/testar no remoto (passa a ser feito aqui)"
-msgstr "Komprimieren/Testen aus der Ferne (wird jetzt hier durchgeführt)"
+msgstr "komprimieren/testen auf dem Remote (wird jetzt hier gemacht)"
 
-#: usr/local/bin/chili-clonedisk:2584
+#: usr/local/bin/chili-clonedisk:2568
 msgid "conferir espaço livre e FAT32"
-msgstr "Überprüfen Sie den freien Speicherplatz und FAT32"
+msgstr "freien Speicher und FAT32 überprüfen"
 
-#: usr/local/bin/chili-clonedisk:2585
-#, sh-printf-format
+#: usr/local/bin/chili-clonedisk:2569
 msgid "não foi possível verificar se %s está em uso (falta: %s)"
-msgstr "Es konnte nicht überprüft werden, ob %s verwendet wird (fehlt: %s)"
+msgstr "Es war nicht möglich zu überprüfen, ob %s verwendet wird (fehlend: %s)"
 
-#: usr/local/bin/chili-clonedisk:2586
-#, sh-printf-format
+#: usr/local/bin/chili-clonedisk:2570
 msgid ""
 "não foi possível verificar se %s está em uso (a verificação não respondeu)"
-msgstr "konnte nicht prüfen, ob %s verwendet wird (Prüfung hat nicht geantwortet)"
+msgstr "Es war nicht möglich zu überprüfen, ob %s in Gebrauch ist (die Überprüfung hat nicht geantwortet)"
 
-#: usr/local/bin/chili-clonedisk:2587
+#: usr/local/bin/chili-clonedisk:2571
 msgid "Partição local -> Imagem remota"
-msgstr "Lokale Partition -> Remote-Image"
+msgstr "Lokale Partition -> Remote-Bild"
 
-#: usr/local/bin/chili-clonedisk:2588
+#: usr/local/bin/chili-clonedisk:2572
 msgid "clonar partição local para imagem remota"
-msgstr "Lokale Partition auf Remote-Image klonen"
+msgstr "lokale Partition auf ein Remote-Image klonen"
 
-#: usr/local/bin/chili-clonedisk:2589
+#: usr/local/bin/chili-clonedisk:2573
 msgid "Partição local -> Partição remota"
 msgstr "Lokale Partition -> Remote-Partition"
 
-#: usr/local/bin/chili-clonedisk:2590
+#: usr/local/bin/chili-clonedisk:2574
 msgid "clonar partição local para partição remota"
-msgstr "Lokale Partition auf Remote-Partition klonen"
+msgstr "lokale Partition auf entfernte Partition klonen"
 
-#: usr/local/bin/chili-clonedisk:2591
+#: usr/local/bin/chili-clonedisk:2575
 msgid "Partição remota -> Imagem local"
-msgstr "Remote-Partition -> Lokales Image"
+msgstr "Remote-Partition -> Lokales Bild"
 
-#: usr/local/bin/chili-clonedisk:2592
+#: usr/local/bin/chili-clonedisk:2576
 msgid "clonar partição remota para imagem local"
-msgstr "Klonen Sie die Remote-Partition auf ein lokales Image"
+msgstr "Remote-Partition auf lokales Image klonen"
 
-#: usr/local/bin/chili-clonedisk:2593
+#: usr/local/bin/chili-clonedisk:2577
 msgid "Partição remota -> Partição local"
 msgstr "Remote-Partition -> Lokale Partition"
 
-#: usr/local/bin/chili-clonedisk:2594
+#: usr/local/bin/chili-clonedisk:2578
 msgid "clonar partição remota para partição local"
-msgstr "Klonen Sie die Remote-Partition auf die lokale Partition"
+msgstr "Remote-Partition auf lokale Partition klonen"
 
-#: usr/local/bin/chili-clonedisk:2595
+#: usr/local/bin/chili-clonedisk:2579
 msgid "Partição remota"
 msgstr "Remote-Partition"
 
-#: usr/local/bin/chili-clonedisk:2596
+#: usr/local/bin/chili-clonedisk:2580
 msgid "Verificação de integridade"
 msgstr "Integritätsprüfung"
 
-#: usr/local/bin/chili-clonedisk:2597
+#: usr/local/bin/chili-clonedisk:2581
 msgid "Calculando sha256..."
-msgstr "Berechnung von sha256..."
+msgstr "SHA256 wird berechnet..."
 
-#: usr/local/bin/chili-clonedisk:2598
+#: usr/local/bin/chili-clonedisk:2582
 msgid "Testando o checksum embutido no formato..."
-msgstr "Testen der im Format integrierten Prüfsumme ..."
+msgstr "Testen der im Format eingebetteten Prüfsumme..."
 
-#: usr/local/bin/chili-clonedisk:2599
+#: usr/local/bin/chili-clonedisk:2583
 msgid "Relendo o destino para comparar..."
-msgstr "Das Schicksal noch einmal lesen, um es zu vergleichen ..."
+msgstr "Das Schicksal noch einmal lesen, um zu vergleichen..."
 
-#: usr/local/bin/chili-clonedisk:2600
-#, sh-printf-format
+#: usr/local/bin/chili-clonedisk:2584
 msgid "A imagem %s está corrompida ou foi alterada. Não é seguro gravá-la."
-msgstr "Das Bild %s ist beschädigt oder verändert. Es ist nicht sicher, es aufzuzeichnen."
+msgstr "Das Bild %s ist beschädigt oder wurde verändert. Es ist nicht sicher, es zu speichern."
 
-#: usr/local/bin/chili-clonedisk:2601
+#: usr/local/bin/chili-clonedisk:2585
 msgid "esperado"
 msgstr "erwartet"
 
-#: usr/local/bin/chili-clonedisk:2602
+#: usr/local/bin/chili-clonedisk:2586
 msgid "obtido"
 msgstr "erhalten"
 
-#: usr/local/bin/chili-clonedisk:2603
-#, sh-printf-format
+#: usr/local/bin/chili-clonedisk:2587
 msgid "A imagem %s não tem hash guardado (.sha256/.info)."
-msgstr "Das %s-Bild verfügt über keinen gespeicherten Hash (.sha256/.info)."
+msgstr "Das Bild %s hat keinen gespeicherten Hash (.sha256/.info)."
 
-#: usr/local/bin/chili-clonedisk:2604
+#: usr/local/bin/chili-clonedisk:2588
 msgid ""
 "Verificado só o checksum embutido no formato: detecta corrupção, mas não uma "
 "troca da imagem."
-msgstr "Geprüft wurde nur die im Format eingebettete Prüfsumme: Sie erkennt zwar eine Beschädigung, aber keine Bildveränderung."
+msgstr "Nur die im Format eingebettete Prüfsumme überprüft: erkennt Beschädigungen, aber keinen Austausch des Bildes."
 
-#: usr/local/bin/chili-clonedisk:2605
+#: usr/local/bin/chili-clonedisk:2589
 msgid ""
 "Verificada só a estrutura do qcow2 (qemu-img check); os dados não puderam "
 "ser conferidos."
-msgstr "Es wurde nur die qcow2-Struktur überprüft (qemu-img-Prüfung); Die Daten konnten nicht überprüft werden."
+msgstr "Nur die Struktur der qcow2 überprüft (qemu-img check); die Daten konnten nicht überprüft werden."
 
-#: usr/local/bin/chili-clonedisk:2606
+#: usr/local/bin/chili-clonedisk:2590
 msgid "Imagem raw sem hash: não há como verificar se ela está íntegra."
-msgstr "Rohbild ohne Hash: Es gibt keine Möglichkeit zu überprüfen, ob es intakt ist."
+msgstr "Raw-Bild ohne Hash: Es gibt keine Möglichkeit zu überprüfen, ob es intakt ist."
 
-#: usr/local/bin/chili-clonedisk:2607
+#: usr/local/bin/chili-clonedisk:2591
 msgid ""
 "Gerar o .sha256 agora? Ele não prova que a imagem está intacta desde a "
 "criação, mas serve de referência daqui para frente."
-msgstr "Jetzt die .sha256 generieren? Es beweist nicht, dass das Bild seit seiner Erstellung intakt war, dient aber als Referenz für die Zukunft."
+msgstr "Jetzt die .sha256 generieren? Es beweist nicht, dass das Bild seit der Erstellung intakt ist, dient aber als Referenz von jetzt an."
 
-#: usr/local/bin/chili-clonedisk:2608
+#: usr/local/bin/chili-clonedisk:2592
 msgid ""
 "Verificar a integridade da imagem antes de gravar? (lê a imagem inteira)"
-msgstr "Bildintegrität vor der Aufnahme prüfen? (Lesen Sie das gesamte Bild)"
+msgstr "Die Integrität des Bildes vor dem Speichern überprüfen? (liest das gesamte Bild)"
 
-#: usr/local/bin/chili-clonedisk:2609
-#, sh-printf-format
+#: usr/local/bin/chili-clonedisk:2593
 msgid "Verificar a gravação? Relê %s (%s) e compara com o que foi gravado."
-msgstr "Überprüfen Sie die Aufnahme? Liest %s (%s) erneut und vergleicht es mit dem, was aufgezeichnet wurde."
+msgstr "Aufnahme überprüfen? Lies %s (%s) erneut und vergleiche es mit dem, was aufgenommen wurde."
 
-#: usr/local/bin/chili-clonedisk:2610
-#, sh-printf-format
+#: usr/local/bin/chili-clonedisk:2594
 msgid "Gravação verificada: %s confere com o que foi gravado."
-msgstr "Verifizierte Aufnahme: %s stimmt mit der Aufnahme überein."
+msgstr "Aufzeichnung überprüft: %s stimmt mit dem aufzeichneten Inhalt überein."
 
-#: usr/local/bin/chili-clonedisk:2611
-#, sh-printf-format
+#: usr/local/bin/chili-clonedisk:2595
 msgid ""
 "O conteúdo lido de %s é diferente do que foi gravado! O destino pode estar "
 "com defeito."
-msgstr "Der aus %s gelesene Inhalt unterscheidet sich vom Geschriebenen! Möglicherweise ist das Ziel fehlerhaft."
+msgstr "Der von %s gelesene Inhalt unterscheidet sich von dem, was gespeichert wurde! Das Ziel könnte defekt sein."
 
-#: usr/local/bin/chili-clonedisk:2612
+#: usr/local/bin/chili-clonedisk:2596
 msgid "Sem ficha (.info) para esta imagem."
-msgstr "Kein Plug (.info) für dieses Bild."
+msgstr "Kein Eintrag (.info) für dieses Bild."
 
-#: usr/local/bin/chili-clonedisk:2613
-#, sh-printf-format
+#: usr/local/bin/chili-clonedisk:2597
 msgid ""
 "Não é possível gravar em '%s' (diretório inexistente, somente leitura ou sem "
 "permissão)."
-msgstr "Es kann nicht in „%s“ geschrieben werden (nicht vorhandenes Verzeichnis, schreibgeschützt oder ohne Berechtigung)."
+msgstr "Es ist nicht möglich, in '%s' zu speichern (nicht vorhandenes Verzeichnis, schreibgeschützt oder keine Berechtigung)."
 
-#: usr/local/bin/chili-clonedisk:2614
-#, sh-printf-format
+#: usr/local/bin/chili-clonedisk:2598
 msgid ""
 "'%s' é FAT32, que não aceita arquivos maiores que 4 GiB, e a imagem terá %s. "
 "Escolha outro local ou um formato comprimido."
-msgstr "„%s“ ist FAT32, das keine Dateien akzeptiert, die größer als 4 GiB sind, und das Bild wird %s haben. Wählen Sie einen anderen Speicherort oder ein komprimiertes Format."
+msgstr "'%s' ist FAT32, das keine Dateien größer als 4 GiB akzeptiert, und das Bild wird %s haben. Wählen Sie einen anderen Ort oder ein komprimiertes Format."
 
-#: usr/local/bin/chili-clonedisk:2615
-#, sh-printf-format
+#: usr/local/bin/chili-clonedisk:2599
 msgid ""
 "'%s' é FAT32 (limite de 4 GiB por arquivo). A imagem comprimida pode passar "
 "disso e falhar no meio. Prosseguir?"
-msgstr "„%s“ ist FAT32 (4 GiB-Limit pro Datei). Das komprimierte Bild kann darüber hinausgehen und zwischendurch ausfallen. Fortfahren?"
+msgstr "'%s' ist FAT32 (Limit von 4 GiB pro Datei). Das komprimierte Bild könnte dies überschreiten und unterwegs fehlschlagen. Fortfahren?"
 
-#: usr/local/bin/chili-clonedisk:2616
-#, sh-printf-format
+#: usr/local/bin/chili-clonedisk:2600
 msgid ""
 "Espaço livre em '%s' (%s) é menor que a origem (%s). A imagem comprimida "
 "pode não caber. Prosseguir?"
-msgstr "Der freie Speicherplatz in „%s“ (%s) ist kleiner als der Ursprung (%s). Das komprimierte Bild passt möglicherweise nicht. Fortfahren?"
+msgstr "Freier Speicherplatz in '%s' (%s) ist kleiner als die Quelle (%s). Das komprimierte Bild könnte nicht passen. Fortfahren?"
 
-#: usr/local/bin/chili-clonedisk:2617
+#: usr/local/bin/chili-clonedisk:2601
 msgid "Disco local -> Disco remoto"
-msgstr "Lokale Festplatte -> Remote-Festplatte"
+msgstr "Lokaler Datenträger -> Remote-Datenträger"
 
-#: usr/local/bin/chili-clonedisk:2618
+#: usr/local/bin/chili-clonedisk:2602
 msgid "clonar disco local para disco remoto"
-msgstr "Klonen Sie die lokale Festplatte auf die Remote-Festplatte"
+msgstr "lokale Festplatte auf Remote-Festplatte klonen"
 
-#: usr/local/bin/chili-clonedisk:2619
-#, sh-printf-format
+#: usr/local/bin/chili-clonedisk:2603
 msgid "O destino %s está em uso e não pode ser sobrescrito:"
 msgstr "Das Ziel %s wird verwendet und kann nicht überschrieben werden:"
 
-#: usr/local/bin/chili-clonedisk:2620
-#, sh-printf-format
+#: usr/local/bin/chili-clonedisk:2604
 msgid "A origem %s está em uso. A cópia pode ficar inconsistente:"
-msgstr "Die Quelle %s wird verwendet. Die Kopie ist möglicherweise inkonsistent:"
+msgstr "Die Quelle %s wird verwendet. Die Kopie kann inkonsistent sein:"
 
-#: usr/local/bin/chili-clonedisk:2621
+#: usr/local/bin/chili-clonedisk:2605
 msgid "Libere o disco no computador remoto e tente de novo."
-msgstr "Geben Sie die Festplatte auf dem Remote-Computer frei und versuchen Sie es erneut."
+msgstr "Geben Sie die Disk auf dem Remote-Computer frei und versuchen Sie es erneut."
 
-#: usr/local/bin/chili-clonedisk:2622
-#, sh-printf-format
+#: usr/local/bin/chili-clonedisk:2606
 msgid "%s montado em %s (sistema)"
-msgstr "%s in %s (System) eingebaut"
+msgstr "%s montiert auf %s (System)"
 
-#: usr/local/bin/chili-clonedisk:2623
-#, sh-printf-format
+#: usr/local/bin/chili-clonedisk:2607
 msgid "%s montado em %s"
-msgstr "%s in %s eingebaut"
+msgstr "%s montiert auf %s"
 
-#: usr/local/bin/chili-clonedisk:2624
-#, sh-printf-format
+#: usr/local/bin/chili-clonedisk:2608
 msgid "%s é swap ativa"
 msgstr "%s ist aktiver Swap"
 
-#: usr/local/bin/chili-clonedisk:2625
-#, sh-printf-format
+#: usr/local/bin/chili-clonedisk:2609
 msgid "%s em uso por %s (LVM/LUKS/RAID)"
-msgstr "%s wird von %s (LVM/LUKS/RAID) verwendet."
+msgstr "%s in Gebrauch von %s (LVM/LUKS/RAID)"
 
-#: usr/local/bin/chili-clonedisk:2626
-#, sh-printf-format
+#: usr/local/bin/chili-clonedisk:2610
 msgid "%s aberto pelo processo %s (%s)"
-msgstr "%s aberto pelo processing %s (%s)"
+msgstr "%s geöffnet durch den Prozess %s (%s)"
 
-#: usr/local/bin/chili-clonedisk:2627
-#, sh-printf-format
+#: usr/local/bin/chili-clonedisk:2611
 msgid "%s pertence a um pool ZFS"
-msgstr "%s bezieht sich auf einen ZFS-Pool"
+msgstr "%s gehört zu einem ZFS-Pool"
 
-#: usr/local/bin/chili-clonedisk:2628
-#, sh-printf-format
+#: usr/local/bin/chili-clonedisk:2612
 msgid "O arquivo %s já existe. Sobrescrever?"
 msgstr "Die Datei %s existiert bereits. Überschreiben?"
 
-#: usr/local/bin/chili-clonedisk:2630
+#: usr/local/bin/chili-clonedisk:2614
 msgid "Disco -> Disco"
-msgstr "Festplatte -> Festplatte"
+msgstr "Disco -> Disco"
 
-#: usr/local/bin/chili-clonedisk:2631
+#: usr/local/bin/chili-clonedisk:2615
 msgid "clonar disco para outro disco"
 msgstr "Festplatte auf eine andere Festplatte klonen"
 
-#: usr/local/bin/chili-clonedisk:2632
+#: usr/local/bin/chili-clonedisk:2616
 msgid "Partição -> Partição"
 msgstr "Partition -> Partition"
 
-#: usr/local/bin/chili-clonedisk:2633
+#: usr/local/bin/chili-clonedisk:2617
 msgid "clonar partição para outra partição"
 msgstr "Partition auf eine andere Partition klonen"
 
-#: usr/local/bin/chili-clonedisk:2634
+#: usr/local/bin/chili-clonedisk:2618
 msgid "Disco -> Imagem"
-msgstr "Festplatte -> Bild"
+msgstr "Disk -> Bild"
 
-#: usr/local/bin/chili-clonedisk:2635
+#: usr/local/bin/chili-clonedisk:2619
 msgid "clonar disco para arquivo de imagem"
-msgstr "Klonen Sie die Festplatte in eine Image-Datei"
+msgstr "Festplatte in Image-Datei klonen"
 
-#: usr/local/bin/chili-clonedisk:2636
+#: usr/local/bin/chili-clonedisk:2620
 msgid "Partição -> Imagem"
-msgstr "Partition -> Image"
+msgstr "Partition -> Bild"
 
-#: usr/local/bin/chili-clonedisk:2637
+#: usr/local/bin/chili-clonedisk:2621
 msgid "clonar partição para arquivo de imagem"
-msgstr "Partition in Image-Datei klonen"
+msgstr "Partition in eine Image-Datei klonen"
 
-#: usr/local/bin/chili-clonedisk:2638
+#: usr/local/bin/chili-clonedisk:2622
 msgid "Imagem -> Disco"
-msgstr "Bild -> Disc"
+msgstr "Bild -> Diskette"
 
-#: usr/local/bin/chili-clonedisk:2639
+#: usr/local/bin/chili-clonedisk:2623
 msgid "clonar imagem para disco"
 msgstr "Bild auf Festplatte klonen"
 
-#: usr/local/bin/chili-clonedisk:2640
+#: usr/local/bin/chili-clonedisk:2624
 msgid "Imagem -> Partição"
 msgstr "Bild -> Partition"
 
-#: usr/local/bin/chili-clonedisk:2641
+#: usr/local/bin/chili-clonedisk:2625
 msgid "clonar imagem para partição"
-msgstr "Bild auf Partition klonen"
+msgstr "Image auf Partition klonen"
 
-#: usr/local/bin/chili-clonedisk:2642
+#: usr/local/bin/chili-clonedisk:2626
 msgid "ISO -> Pendrive/Disco"
-msgstr "ISO -> Pendrive/Disk"
+msgstr "ISO -> USB-Stick/Datenträger"
 
-#: usr/local/bin/chili-clonedisk:2643
+#: usr/local/bin/chili-clonedisk:2627
 msgid "gravar ISO para dar boot"
-msgstr "ISO zum Booten brennen"
+msgstr "ISO brennen, um zu booten"
 
-#: usr/local/bin/chili-clonedisk:2644
+#: usr/local/bin/chili-clonedisk:2628
 msgid "Disco local -> Imagem remota"
 msgstr "Lokale Festplatte -> Remote-Image"
 
-#: usr/local/bin/chili-clonedisk:2645
+#: usr/local/bin/chili-clonedisk:2629
 msgid "clonar disco local para imagem remota"
-msgstr "Lokale Festplatte auf Remote-Image klonen"
+msgstr "lokale Festplatte auf Remote-Image klonen"
 
-#: usr/local/bin/chili-clonedisk:2646
+#: usr/local/bin/chili-clonedisk:2630
 msgid "Imagem remota -> Disco/Partição local"
-msgstr "Remote-Image -> Lokale Festplatte/Partition"
+msgstr "Remote-Bild -> Lokale Festplatte/Partition"
 
-#: usr/local/bin/chili-clonedisk:2647
+#: usr/local/bin/chili-clonedisk:2631
 msgid "clonar imagem remota para disco/partição local"
-msgstr "Klonen Sie das Remote-Image auf die lokale Festplatte/Partition"
+msgstr "Remote-Image auf lokale Festplatte/Partition klonen"
 
-#: usr/local/bin/chili-clonedisk:2648
+#: usr/local/bin/chili-clonedisk:2632
 msgid "Disco remoto -> Imagem local"
-msgstr "Remote-Festplatte -> Lokales Image"
+msgstr "Remote-Disk -> Lokales Image"
 
-#: usr/local/bin/chili-clonedisk:2649
+#: usr/local/bin/chili-clonedisk:2633
 msgid "clonar disco remoto para imagem local"
-msgstr "Klonen Sie die Remote-Festplatte auf ein lokales Image"
+msgstr "Remote-Laufwerk auf lokales Image klonen"
 
-#: usr/local/bin/chili-clonedisk:2650
+#: usr/local/bin/chili-clonedisk:2634
 msgid "Disco remoto -> Disco local"
-msgstr "Remote-Festplatte -> Lokale Festplatte"
+msgstr "Remote-Laufwerk -> Lokales Laufwerk"
 
-#: usr/local/bin/chili-clonedisk:2651
+#: usr/local/bin/chili-clonedisk:2635
 msgid "clonar disco remoto para disco local"
-msgstr "Klonen Sie die Remote-Festplatte auf die lokale Festplatte"
+msgstr "Remote-Disk auf lokalen Datenträger klonen"
 
-#: usr/local/bin/chili-clonedisk:2652
+#: usr/local/bin/chili-clonedisk:2636
 msgid "Clonar (local)"
 msgstr "Klonen (lokal)"
 
-#: usr/local/bin/chili-clonedisk:2653
+#: usr/local/bin/chili-clonedisk:2637
 msgid "Criar imagem"
 msgstr "Bild erstellen"
 
-#: usr/local/bin/chili-clonedisk:2654
+#: usr/local/bin/chili-clonedisk:2638
 msgid "Restaurar imagem"
 msgstr "Bild wiederherstellen"
 
-#: usr/local/bin/chili-clonedisk:2655
+#: usr/local/bin/chili-clonedisk:2639
 msgid "Rede (SSH)"
-msgstr "Einlösen (SSH)"
+msgstr "Sprechen (SSH)"
 
-#: usr/local/bin/chili-clonedisk:2656
+#: usr/local/bin/chili-clonedisk:2640
 msgid "Escolha a operação"
-msgstr "Wählen Sie den Vorgang"
+msgstr "Wählen Sie die Operation"
 
-#: usr/local/bin/chili-clonedisk:2657
+#: usr/local/bin/chili-clonedisk:2641
 msgid "Entre com as credenciais do servidor SSH:"
-msgstr "Geben Sie Ihre SSH-Server-Anmeldeinformationen ein:"
+msgstr "Geben Sie die SSH-Server-Zugangsdaten ein:"
 
-#: usr/local/bin/chili-clonedisk:2658
+#: usr/local/bin/chili-clonedisk:2642
 msgid ""
 "Para ler discos, o usuário remoto precisa ser root ou ter sudo sem senha."
-msgstr "Um Festplatten lesen zu können, muss der Remote-Benutzer Root sein oder über sudo ohne Passwort verfügen."
+msgstr "Um Disks zu lesen, muss der entfernte Benutzer Root sein oder Sudo ohne Passwort haben."
 
-#: usr/local/bin/chili-clonedisk:2659
+#: usr/local/bin/chili-clonedisk:2643
 msgid "Nenhum disco encontrado no servidor remoto."
-msgstr "Auf dem Remote-Server wurden keine Festplatten gefunden."
+msgstr "Keine Festplatte auf dem entfernten Server gefunden."
 
-#: usr/local/bin/chili-clonedisk:2660
+#: usr/local/bin/chili-clonedisk:2644
 msgid "Disco remoto"
-msgstr "Remote-Festplatte"
+msgstr "Remote-Laufwerk"
 
-#: usr/local/bin/chili-clonedisk:2661
+#: usr/local/bin/chili-clonedisk:2645
 msgid "em uso"
-msgstr "im Einsatz"
+msgstr "in Gebrauch"
 
-#: usr/local/bin/chili-clonedisk:2662
+#: usr/local/bin/chili-clonedisk:2646
 msgid "Novos UUIDs"
 msgstr "Neue UUIDs"
 
-#: usr/local/bin/chili-clonedisk:2663
+#: usr/local/bin/chili-clonedisk:2647
 msgid ""
 "O destino ficou com os mesmos identificadores da origem (UUID do sistema de "
 "arquivos, PARTUUID, disk-id e UUID/nome do VG no LVM).\\n\\nGere novos se "
@@ -1066,103 +1034,98 @@ msgid ""
 "destino for substituir a origem ou precisar dar boot: o fstab e o GRUB do "
 "sistema clonado usam esses identificadores.\\n\\nGerar novos UUIDs no "
 "destino?"
-msgstr "Das Ziel hat die gleichen Kennungen wie die Quelle (Dateisystem-UUID, PARTUUID, Festplatten-ID und UUID/VG-Name in LVM).\\\n\\\nGenerieren Sie neue, wenn Quelle und Ziel mit derSELBEN Maschine verbunden werden sollen. Andernfalls mountet das System möglicherweise die falsche Festplatte oder LVM meldet ein doppeltes PV.\\\n\\\nNICHT generieren, wenn das Ziel die Quelle ersetzt oder gestartet werden muss: Die fstab und GRUB des geklonten Systems verwenden diese Kennungen.\\\n\\\nNeue UUIDs am Ziel generieren?"
+msgstr "Das Ziel behielt die gleichen Kennungen wie die Quelle (Dateisystem-UUID, PARTUUID, disk-id und UUID/Name der VG im LVM).\\n\\nErstellen Sie neue, wenn Quelle und Ziel auf demselben Rechner verbunden bleiben sollen: andernfalls kann das System die falsche Festplatte einhängen oder das LVM einen doppelten PV melden.\\n\\nNICHT erstellen, wenn das Ziel die Quelle ersetzen oder booten muss: fstab und GRUB des geklonten Systems verwenden diese Kennungen.\\n\\nNeue UUIDs im Ziel erstellen?"
 
-#: usr/local/bin/chili-clonedisk:2664
+#: usr/local/bin/chili-clonedisk:2648
 msgid "Nenhum identificador encontrado para alterar."
-msgstr "Es wurden keine zu ändernden Bezeichner gefunden."
+msgstr "Kein Bezeichner zum Ändern gefunden."
 
-#: usr/local/bin/chili-clonedisk:2665
+#: usr/local/bin/chili-clonedisk:2649
 msgid "Entre com as credenciais do servidor SSH e o caminho da imagem:"
-msgstr "Geben Sie Ihre SSH-Server-Anmeldeinformationen und den Image-Pfad ein:"
+msgstr "Geben Sie die SSH-Server-Anmeldedaten und den Pfad zum Bild ein:"
 
-#: usr/local/bin/chili-clonedisk:2666
+#: usr/local/bin/chili-clonedisk:2650
 msgid "Arquivo Remoto  :"
-msgstr "Remote-Datei:"
+msgstr "Remote-Datei :"
 
-#: usr/local/bin/chili-clonedisk:2667
+#: usr/local/bin/chili-clonedisk:2651
 msgid ""
 "Imagens QCOW2 não podem ser restauradas direto pela rede. Copie o arquivo "
 "para esta máquina e use Imagem para Disco/Partição."
-msgstr "QCOW2-Bilder können nicht direkt über das Netzwerk wiederhergestellt werden. Kopieren Sie die Datei auf diesen Computer und verwenden Sie „Image to Disk/Partition“."
+msgstr "QCOW2-Bilder können nicht direkt über das Netzwerk wiederhergestellt werden. Kopieren Sie die Datei auf diesen Rechner und verwenden Sie Bild auf Festplatte/Partition."
 
-#: usr/local/bin/chili-clonedisk:2668
-#, sh-printf-format
+#: usr/local/bin/chili-clonedisk:2652
 msgid "Arquivo remoto não encontrado ou sem permissão de leitura: %s"
-msgstr "Remote-Datei nicht gefunden oder ohne Leseberechtigung: %s"
+msgstr "Remote-Datei nicht gefunden oder keine Leseberechtigung: %s"
 
-#: usr/local/bin/chili-clonedisk:2669
+#: usr/local/bin/chili-clonedisk:2653
 msgid "Restaurar em"
-msgstr "Wiederherstellen auf"
+msgstr "Wiederherstellen in"
 
-#: usr/local/bin/chili-clonedisk:2670
+#: usr/local/bin/chili-clonedisk:2654
 msgid "Disco inteiro"
-msgstr "Ganze CD"
+msgstr "Ganzes Album"
 
-#: usr/local/bin/chili-clonedisk:2671
+#: usr/local/bin/chili-clonedisk:2655
 msgid "Partição"
 msgstr "Partition"
 
-#: usr/local/bin/chili-clonedisk:2672
-#, sh-printf-format
+#: usr/local/bin/chili-clonedisk:2656
 msgid "A imagem (%s) é maior que o destino (%s). Prosseguir?"
 msgstr "Das Bild (%s) ist größer als das Ziel (%s). Fortfahren?"
 
-#: usr/local/bin/chili-clonedisk:2673
+#: usr/local/bin/chili-clonedisk:2657
 msgid "Uso:"
-msgstr "verwenden:"
+msgstr "Verwendung:"
 
-#: usr/local/bin/chili-clonedisk:2674
+#: usr/local/bin/chili-clonedisk:2658
 msgid "sem parâmetros, abre a interface (dialog)"
 msgstr "ohne Parameter, öffnet die Schnittstelle (Dialog)"
 
-#: usr/local/bin/chili-clonedisk:2675
+#: usr/local/bin/chili-clonedisk:2659
 msgid "exibir esta ajuda e sair"
-msgstr "Zeigen Sie diese Hilfe an und beenden Sie den Vorgang"
+msgstr "diese Hilfe anzeigen und beenden"
 
-#: usr/local/bin/chili-clonedisk:2676
+#: usr/local/bin/chili-clonedisk:2660
 msgid "mostrar versão"
 msgstr "Version anzeigen"
 
-#: usr/local/bin/chili-clonedisk:2677
+#: usr/local/bin/chili-clonedisk:2661
 msgid "Idioma da interface"
 msgstr "Schnittstellensprache"
 
-#: usr/local/bin/chili-clonedisk:2678
+#: usr/local/bin/chili-clonedisk:2662
 msgid "Escolha o idioma:"
-msgstr "Sprache wählen:"
+msgstr "Wählen Sie die Sprache:"
 
-#: usr/local/bin/chili-clonedisk:2679
-#, sh-printf-format
+#: usr/local/bin/chili-clonedisk:2663
 msgid ""
 "O destino '%s' está no próprio dispositivo de origem (%s). Escolha outro "
 "local."
-msgstr "Das Ziel „%s“ befindet sich auf dem Quellgerät selbst (%s). Wählen Sie einen anderen Standort."
+msgstr "Das Ziel '%s' befindet sich auf dem Quellgerät selbst (%s). Wählen Sie einen anderen Ort."
 
-#: usr/local/bin/chili-clonedisk:2680
-#, sh-printf-format
+#: usr/local/bin/chili-clonedisk:2664
 msgid ""
 "Espaço livre insuficiente em '%s': necessário %s, disponível %s. Escolha "
 "outro local."
-msgstr "Nicht genügend freier Speicherplatz in „%s“: erforderlicher %s, verfügbarer %s. Wählen Sie einen anderen Standort."
+msgstr "Unzureichender freier Speicherplatz auf '%s': benötigt %s, verfügbar %s. Wählen Sie einen anderen Ort."
 
-#: usr/local/bin/chili-clonedisk:2681
-#, sh-printf-format
+#: usr/local/bin/chili-clonedisk:2665
 msgid "Falha na conversão para QCOW2. O arquivo RAW foi mantido em '%s'."
-msgstr "Die Konvertierung zu QCOW2 ist fehlgeschlagen. Die RAW-Datei wurde unter „%s“ gespeichert."
+msgstr "Fehler bei der Konvertierung in QCOW2. Die RAW-Datei wurde in '%s' beibehalten."
 
-#: usr/local/bin/chili-clonedisk:2682
+#: usr/local/bin/chili-clonedisk:2666
 msgid "Falha na clonagem!"
-msgstr "Das Klonen ist fehlgeschlagen!"
+msgstr "Fehler beim Klonen!"
 
-#: usr/local/bin/chili-clonedisk:2683
+#: usr/local/bin/chili-clonedisk:2667
 msgid "Falha na clonagem remota!"
-msgstr "Das Remote-Klonen ist fehlgeschlagen!"
+msgstr "Fehler beim Remote-Klonen!"
 
-#: usr/local/bin/chili-clonedisk:2684
+#: usr/local/bin/chili-clonedisk:2668
 msgid "instalação automática não suportada. Instale manualmente:"
-msgstr "Automatische Installation wird nicht unterstützt. Manuell installieren:"
+msgstr "Automatische Installation wird nicht unterstützt. Bitte manuell installieren:"
 
-#: usr/local/bin/chili-clonedisk:2691
+#: usr/local/bin/chili-clonedisk:2675
 msgid "_"
 msgstr "_"
